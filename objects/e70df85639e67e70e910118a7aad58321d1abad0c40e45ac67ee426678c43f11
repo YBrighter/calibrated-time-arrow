@@ -1,0 +1,51 @@
+{
+  "body": {
+    "dimension": "mathematical correctness: sharpness",
+    "evidence": [
+      "ni:///sha-256;xOb5MtvTt3jJdVgE67-U00fIUIAj00uL-hbFslaRDVQ",
+      "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE"
+    ],
+    "examined": [
+      "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI"
+    ],
+    "independence": {
+      "independent": true,
+      "limits": "nonblind, same controller/project and possible model family; no host-attested independence or cross-model certification",
+      "scope": "self-reported new visible Chat with no authorized predecessor original-author reply; independently rederived proof and new exact calculations; explicitly separate same-method replay"
+    },
+    "method": "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+    "outcome": "accept",
+    "reporter": {
+      "attribution": "P10-Z01 / GPT-6.2 self-report",
+      "basis": "independent proof reconstruction, finite exact computations, bounded source audit"
+    },
+    "runtime": {
+      "python": "3.13.5",
+      "scope": "analytic proof + finite checks; same-method author replay separately recorded",
+      "sympy": "1.14.0"
+    },
+    "scope": "Genuine CTMC lower for each rank class, every fixed rank-two/defect-one E and pi; intermediate fixed E not proven; comparison not reversal witness",
+    "session": "P10-Z01 visible current Chat; host ID unavailable",
+    "target": "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI"
+  },
+  "kind": "review",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;xOb5MtvTt3jJdVgE67-U00fIUIAj00uL-hbFslaRDVQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE",
+      "kind": "record"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+check_e01.py: exact stdout matches historical log
+check_z01.py: exact stdout matches historical log
+Python 3.13.5, SymPy 1.14.0

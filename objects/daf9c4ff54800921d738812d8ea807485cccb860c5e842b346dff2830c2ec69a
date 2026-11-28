@@ -1,0 +1,36 @@
+{
+  "body": {
+    "content": "ni:///sha-256;0fkv0RJ7qtf_1_l-F7hBp_bdfaKrCw0R-4MKAE5T2Vk",
+    "mediaType": "text/markdown",
+    "scope": "Fixed n and specified simple pairs; n vs 2n passive comparator reversible in output; exponent 4n-6; U04 alternative exponent proof",
+    "source": {
+      "access": "available",
+      "locator": "science/03-reset-analytic.md"
+    },
+    "title": "Rank-one reset analytic filtering and passive simple-testing exponent"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;0fkv0RJ7qtf_1_l-F7hBp_bdfaKrCw0R-4MKAE5T2Vk",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;cYIUn5_foN-3Q2bwCmgfR_ncJe3Db6w_FyHtc2HaT6E",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;gT-4dUomjrL1fYsemgoFkEOeKRl-Yc1ocapLQlMa728",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;3tGemF8yoKYHN9Hmmv1TGdEVVu5w6HFtR2US_b-QzGU",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;sq5u5FHyZIAU_QKAPRv8yMsxAhk0ow_qlMVeK2P9ilw",
+      "kind": "record"
+    }
+  ]
+}

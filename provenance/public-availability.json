@@ -1,0 +1,495 @@
+{
+  "format": "P10-public-selection/1",
+  "historical_objects": {
+    "ni:///sha-256;-MJFZ8cfu_cl3PdAEoorjSLpgVZWpV8vkOAap9Zo9RU": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY",
+        "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+        "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE",
+        "ni:///sha-256;g-VDYR0MFyg59t4w9nmE5e5TRQ04XmrLm20k6pie1yk"
+      ],
+      "path": "objects/f8c24567c71fbbf725dcf740128a2b8d22e9815656a55f2f90e01aa7d668f515",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;-ZcwIWysvQMEJ7KeYYsKUVF0tLV0nebfbgA8fGf9Dqw": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;xQ6rWHcj5nyoOtQSiZAmq4LNXKdkMh9AghNsyd2fOHo",
+        "ni:///sha-256;78lJzw_XIQUlpLdE_19jp9TV0PLJ3Xzq_TLs4cX--co",
+        "ni:///sha-256;6CGrXkJadFq9xJks_XIsB72ihX5TvksPkUhpd027ksY",
+        "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY"
+      ],
+      "path": "objects/f99730216cacbd030427b29e618b0a515174b4b5749de6df6e003c7c67fd0eac",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;2aL5F6tseUBInd1k3dpVA3PeafjIE3e_6Yh-xyZWR54": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8WPWs-9gd2kvyKoIFvYEuztFk7xXgVT8TEEVXcfZ1zc",
+        "ni:///sha-256;8_cSGw99Hejwb3hWQFXCDwlAxgVHn0_HdK_J0tM5zkA"
+      ],
+      "path": "objects/d9a2f917ab6c7940489ddd64ddda550373de69f8c81377bfe9887ec72656479e",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;2vnE_1SACSHXOIEtjqgHSFzMuGDF6EKzRt_ygwwuxpo": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;cYIUn5_foN-3Q2bwCmgfR_ncJe3Db6w_FyHtc2HaT6E",
+        "ni:///sha-256;gT-4dUomjrL1fYsemgoFkEOeKRl-Yc1ocapLQlMa728"
+      ],
+      "path": "objects/daf9c4ff54800921d738812d8ea807485cccb860c5e842b346dff2830c2ec69a",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;3-ZLrfdrDg3B3Ri_u4muCRZPxJupD_f9UhDDfBPfBSE": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+        "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+        "ni:///sha-256;g-VDYR0MFyg59t4w9nmE5e5TRQ04XmrLm20k6pie1yk"
+      ],
+      "path": "objects/dfe64badf76b0e0dc1dd18bfbb89ae09164fc49ba90ff7fd5210c37c13df0521",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;3UOSQtEEV6t4eGLCun644TGTgZz7eGCIM7xWvzm1vI4": {
+      "kind": "bytes",
+      "status": "restricted"
+    },
+    "ni:///sha-256;3_KpTrwTODY53bfCX5lRMF5Pwrm8CC_24XupmxQuZco": {
+      "kind": "bytes",
+      "status": "restricted"
+    },
+    "ni:///sha-256;5Ze5PRnGkpUkzYCCXpHlmIIwUWC4il09vc9Qb01NqyM": {
+      "kind": "record",
+      "status": "restricted"
+    },
+    "ni:///sha-256;5w34VjnmfnDpEBGKeq1YMh0autDEDkWsZ-5CZnjEPxE": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+        "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+        "ni:///sha-256;xOb5MtvTt3jJdVgE67-U00fIUIAj00uL-hbFslaRDVQ",
+        "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE"
+      ],
+      "path": "objects/e70df85639e67e70e910118a7aad58321d1abad0c40e45ac67ee426678c43f11",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;66a6mkB0p-OI7KGtmK6TzXqnIQNX7Ee9-RxWyLJEUYQ": {
+      "kind": "record",
+      "status": "restricted"
+    },
+    "ni:///sha-256;6CGrXkJadFq9xJks_XIsB72ihX5TvksPkUhpd027ksY": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;y8OkWHWz916MBawbAxtaGknQhm7AcsOeiV0Nqauj0dY",
+        "ni:///sha-256;xQ6rWHcj5nyoOtQSiZAmq4LNXKdkMh9AghNsyd2fOHo",
+        "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY"
+      ],
+      "path": "objects/e821ab5e425a745abdc4992cfd722c07bda2857e53be4b0f914869774dbb92c6",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;p7Of5bKTy8AvcPfI5mAZXnU9TYXqR8v-tKhqa8Fo0kg",
+        "ni:///sha-256;3_KpTrwTODY53bfCX5lRMF5Pwrm8CC_24XupmxQuZco"
+      ],
+      "path": "objects/e911f0d5225a695655c4aeff713ba047d21d3eb409f5c597e4e2feda1856a984",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;6hEBp2v3mtNnx6zHVp8PP1qa3yD_viK0uy0FY7I0XjM": {
+      "kind": "record",
+      "status": "restricted"
+    },
+    "ni:///sha-256;78lJzw_XIQUlpLdE_19jp9TV0PLJ3Xzq_TLs4cX--co": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;p7Of5bKTy8AvcPfI5mAZXnU9TYXqR8v-tKhqa8Fo0kg",
+        "ni:///sha-256;n1MOLcB7dlfJ8VcHacNU16weTVJm384I7BXiEsUa0RQ"
+      ],
+      "path": "objects/efc949cf0fd7210525a4b744ff5f63a7d4d5d0f2c9dd7ceafd32ece1c5fef9ca",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;8WPWs-9gd2kvyKoIFvYEuztFk7xXgVT8TEEVXcfZ1zc": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8_cSGw99Hejwb3hWQFXCDwlAxgVHn0_HdK_J0tM5zkA"
+      ],
+      "path": "objects/f163d6b3ef6077692fc8aa0816f604bb3b4593bc578154fc4c41155dc7d9d737",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;8_cSGw99Hejwb3hWQFXCDwlAxgVHn0_HdK_J0tM5zkA": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;2vnE_1SACSHXOIEtjqgHSFzMuGDF6EKzRt_ygwwuxpo"
+      ],
+      "path": "objects/f3f7121b0f7d1de8f06f78564055c20f0940c605479f4fc774afc9d2d339ce40",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;6CGrXkJadFq9xJks_XIsB72ihX5TvksPkUhpd027ksY",
+        "ni:///sha-256;mv8Ujcu3cDyOn4Kla13Yla6ns2GvAwsBVD_Ju_Gk5Wg",
+        "ni:///sha-256;awFBTugsOvaerCVoUKi0jhv4IgaxgGid_uk-4jT21tI",
+        "ni:///sha-256;78lJzw_XIQUlpLdE_19jp9TV0PLJ3Xzq_TLs4cX--co",
+        "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY"
+      ],
+      "path": "objects/f1c870b64838b1a0d8f56910e3452124373e197b4840aba34c54407b9d119132",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+        "ni:///sha-256;bMZH5MUJXNEW_fq7bXdhD6Lb6No2XS8Zr0SQJrrlMm4",
+        "ni:///sha-256;78lJzw_XIQUlpLdE_19jp9TV0PLJ3Xzq_TLs4cX--co"
+      ],
+      "path": "objects/f52266eac76378129d99d62896bfa5467fd3a6e63012b7b055b428f53ee2912a",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;AMKfi4B5mfqY8py-2ceu6t4dvDgXI_u52cLMb2LkXY0": {
+      "kind": "bytes",
+      "status": "restricted"
+    },
+    "ni:///sha-256;AN7rlviotO1a5n4962lpgwcxR1mLlQlAPrQYa_y_Z0I": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;y8OkWHWz916MBawbAxtaGknQhm7AcsOeiV0Nqauj0dY",
+        "ni:///sha-256;78lJzw_XIQUlpLdE_19jp9TV0PLJ3Xzq_TLs4cX--co",
+        "ni:///sha-256;6CGrXkJadFq9xJks_XIsB72ihX5TvksPkUhpd027ksY",
+        "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY"
+      ],
+      "path": "objects/00deeb96f8a8b4ed5ae67e3deb696983073147598b9509403eb4186bfcbf6742",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;B5DVUyWJzHYF9ft8kEUNB0ayuE0Apl64vsu105vjyQo": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;zhMpbCeqlovDhWZhFdMPns-yHhJsEmLWnsrYlY7CFgY",
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+        "ni:///sha-256;hE0kEgC8F4OEQPP39h96qyeomi5NYXjgyBlUHVetNi0"
+      ],
+      "path": "objects/0790d5532589cc7605f5fb7c90450d0746b2b84d00a65eb8becbb5d39be3c90a",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;BqJjhBA009X4rS74Hup8oM5s_Mb8yuq4rWhd8IpNoj0": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+        "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+        "ni:///sha-256;C_ikRAR_sj4caqSzcFmE7qGphlz60_X8t6z9NXxUM54"
+      ],
+      "path": "objects/06a263841034d3d5f8ad2ef81eea7ca0ce6cfcc6fccaeab8ad685df08a4da23d",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;C_ikRAR_sj4caqSzcFmE7qGphlz60_X8t6z9NXxUM54": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+        "ni:///sha-256;xOb5MtvTt3jJdVgE67-U00fIUIAj00uL-hbFslaRDVQ",
+        "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ"
+      ],
+      "path": "objects/0bf8a444047fb23e1c6aa4b3705984eea1a9865cfad3f5fcb7acfd357c54339e",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;FOff3FGDannaQu9rcNMaQ0Qxauq18B8mW61XIyiwY4o": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+        "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+        "ni:///sha-256;xOb5MtvTt3jJdVgE67-U00fIUIAj00uL-hbFslaRDVQ",
+        "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE"
+      ],
+      "path": "objects/14e7dfdc51836a79da42ef6b70d31a4344316aeab5f01f265bad572328b0638a",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;GBFMdl8yz5HfmEi66VOL9vrZD_z-MHVs9DUnFj8V0us": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;zhMpbCeqlovDhWZhFdMPns-yHhJsEmLWnsrYlY7CFgY",
+        "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+        "ni:///sha-256;hE0kEgC8F4OEQPP39h96qyeomi5NYXjgyBlUHVetNi0"
+      ],
+      "path": "objects/18114c765f32cf91df9848bae9538bf6fad90ffcfe30756cf43527163f15d2eb",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;GBvI_Afgo00oAV6YHTGexAoMmHhZrqCPwpBYJSQCick": {
+      "kind": "record",
+      "status": "restricted"
+    },
+    "ni:///sha-256;JLlEq-5IYpK8nvnjjV9z0ogcep_gRkcpGhz_lA2sHT4": {
+      "kind": "bytes",
+      "status": "restricted"
+    },
+    "ni:///sha-256;KJsW2214IDEGoszkCDFzf58gSuuDjqaraMgnIfPPsnU": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;p7Of5bKTy8AvcPfI5mAZXnU9TYXqR8v-tKhqa8Fo0kg"
+      ],
+      "path": "objects/289b16db6d78203106a2cce40831737f9f204aeb838ea6ab68c82721f3cfb275",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY",
+        "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ"
+      ],
+      "path": "objects/2ce8923bc88bbb819add180f10a95996a71acf197ed1b34bb40b93e57b209021",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;RfsngbaORjWM-RgbiBMfQzv1NbLpLUj3FBF9rwPTWSY": {
+      "kind": "record",
+      "status": "restricted"
+    },
+    "ni:///sha-256;ScGY5kNsA2cW-UE0vuOUb8RLuI4Cu9LT9OAg-Py00-o": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+        "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+        "ni:///sha-256;C_ikRAR_sj4caqSzcFmE7qGphlz60_X8t6z9NXxUM54"
+      ],
+      "path": "objects/49c198e6436c036716f94134bee3946fc44bb88e02bbd2d3f4e020f8fcb4d3ea",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;StUoTIJRtoeKyh-YYvM__i86x8Jvg_bEdnmTcJlZ2x8": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+        "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+        "ni:///sha-256;C_ikRAR_sj4caqSzcFmE7qGphlz60_X8t6z9NXxUM54",
+        "ni:///sha-256;xOb5MtvTt3jJdVgE67-U00fIUIAj00uL-hbFslaRDVQ"
+      ],
+      "path": "objects/4ad5284c8251b6878aca1f9862f33ffe2f3ac7c26f83f6c4767993709959db1f",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;W6VX5JmPq1kEZAbAY6nKCk-9UfxhjKDC8iU8iJz4x60": {
+      "kind": "bytes",
+      "status": "restricted"
+    },
+    "ni:///sha-256;_SdIzLrB0YrE2a08ChmL26Oh4M8oZtAJpxVyVytkNnI": {
+      "kind": "bytes",
+      "status": "restricted"
+    },
+    "ni:///sha-256;awFBTugsOvaerCVoUKi0jhv4IgaxgGid_uk-4jT21tI": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;2aL5F6tseUBInd1k3dpVA3PeafjIE3e_6Yh-xyZWR54",
+        "ni:///sha-256;mv8Ujcu3cDyOn4Kla13Yla6ns2GvAwsBVD_Ju_Gk5Wg",
+        "ni:///sha-256;nF5BgkptrgAG3A1coOD0oslLtGkqRSPlPXKwsje7L8g"
+      ],
+      "path": "objects/6b01414ee82c3af69eac256850a8b48e1bf82206b180689dfee93ee234f6d6d2",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;bFosrX0KFWqJOEX9ljL7A1c_IomuOCV9U_8l6kOqYAc": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+        "ni:///sha-256;y8OkWHWz916MBawbAxtaGknQhm7AcsOeiV0Nqauj0dY",
+        "ni:///sha-256;6CGrXkJadFq9xJks_XIsB72ihX5TvksPkUhpd027ksY",
+        "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY"
+      ],
+      "path": "objects/6c5a2cad7d0a156a893845fd9632fb03573f2289ae38257d53ff25ea43aa6007",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;bMZH5MUJXNEW_fq7bXdhD6Lb6No2XS8Zr0SQJrrlMm4": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;awFBTugsOvaerCVoUKi0jhv4IgaxgGid_uk-4jT21tI",
+        "ni:///sha-256;nF5BgkptrgAG3A1coOD0oslLtGkqRSPlPXKwsje7L8g"
+      ],
+      "path": "objects/6cc647e4c5095cd116fdfabb6d77610fa2dbe8da365d2f19af449026bae5326e",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;cYIUn5_foN-3Q2bwCmgfR_ncJe3Db6w_FyHtc2HaT6E": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;66a6mkB0p-OI7KGtmK6TzXqnIQNX7Ee9-RxWyLJEUYQ"
+      ],
+      "path": "objects/7182149f9fdfa0dfb74366f00a681f47f9dc25edc36fac3f1721ed7361da4fa1",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;g-VDYR0MFyg59t4w9nmE5e5TRQ04XmrLm20k6pie1yk": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY",
+        "ni:///sha-256;GBvI_Afgo00oAV6YHTGexAoMmHhZrqCPwpBYJSQCick",
+        "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE"
+      ],
+      "path": "objects/83e543611d0c172839f6de30f67984e5ee53450d385e6acb9b6d24ea989ed729",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;gT-4dUomjrL1fYsemgoFkEOeKRl-Yc1ocapLQlMa728": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;cYIUn5_foN-3Q2bwCmgfR_ncJe3Db6w_FyHtc2HaT6E"
+      ],
+      "path": "objects/813fb8754a268eb2f57d8b1e9a0a0590439e29197e61cd6871aa4b42531aef6f",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;hE0kEgC8F4OEQPP39h96qyeomi5NYXjgyBlUHVetNi0": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+        "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+        "ni:///sha-256;m7D9MBCODM_-gQD6mzEHA_JjQPgdVYvaN8RBfwvNS5I",
+        "ni:///sha-256;FOff3FGDannaQu9rcNMaQ0Qxauq18B8mW61XIyiwY4o",
+        "ni:///sha-256;5w34VjnmfnDpEBGKeq1YMh0autDEDkWsZ-5CZnjEPxE",
+        "ni:///sha-256;StUoTIJRtoeKyh-YYvM__i86x8Jvg_bEdnmTcJlZ2x8",
+        "ni:///sha-256;BqJjhBA009X4rS74Hup8oM5s_Mb8yuq4rWhd8IpNoj0",
+        "ni:///sha-256;ScGY5kNsA2cW-UE0vuOUb8RLuI4Cu9LT9OAg-Py00-o",
+        "ni:///sha-256;-MJFZ8cfu_cl3PdAEoorjSLpgVZWpV8vkOAap9Zo9RU",
+        "ni:///sha-256;3-ZLrfdrDg3B3Ri_u4muCRZPxJupD_f9UhDDfBPfBSE",
+        "ni:///sha-256;q2juUtefQm7Ws9Jr_c_UmT02KIKYRz5ADYdN2a5AWTw"
+      ],
+      "path": "objects/844d241200bc17838440f3f7f61f7aab27a89a2e4d6178e0c819541d57ad362d",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;heRuqPaB67dGEyd1FCKwwC1kqR_tiGfPBLGK0GhtbDo": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+        "ni:///sha-256;bMZH5MUJXNEW_fq7bXdhD6Lb6No2XS8Zr0SQJrrlMm4",
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI"
+      ],
+      "path": "objects/85e46ea8f681ebb7461327751422b0c02d64a91fed8867cf04b18ad0686d6c3a",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;ho52HmKSdPCG7_kSjP3txND075GAmlS3imAwfW18FJk": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+        "ni:///sha-256;xQ6rWHcj5nyoOtQSiZAmq4LNXKdkMh9AghNsyd2fOHo",
+        "ni:///sha-256;6CGrXkJadFq9xJks_XIsB72ihX5TvksPkUhpd027ksY"
+      ],
+      "path": "objects/868e761e629274f086eff9128cfdedc4d0f4ef91809a54b78a60307d6d7c1499",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;jH19uiMCfWiwXvfIEMwOhyuX7Kpl74omUdZT_7rOzaI": {
+      "kind": "record",
+      "status": "restricted"
+    },
+    "ni:///sha-256;m7D9MBCODM_-gQD6mzEHA_JjQPgdVYvaN8RBfwvNS5I": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+        "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+        "ni:///sha-256;xOb5MtvTt3jJdVgE67-U00fIUIAj00uL-hbFslaRDVQ",
+        "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE"
+      ],
+      "path": "objects/9bb0fd30108e0ccffe8100fa9b310703f26340f81d558bda37c4417f0bcd4b92",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;mv8Ujcu3cDyOn4Kla13Yla6ns2GvAwsBVD_Ju_Gk5Wg": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8WPWs-9gd2kvyKoIFvYEuztFk7xXgVT8TEEVXcfZ1zc",
+        "ni:///sha-256;nF5BgkptrgAG3A1coOD0oslLtGkqRSPlPXKwsje7L8g"
+      ],
+      "path": "objects/9aff148dcbb7703c8e9f82a56b5dd895aea7b361af030b01543fc9bbf1a4e568",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;n1MOLcB7dlfJ8VcHacNU16weTVJm384I7BXiEsUa0RQ": {
+      "kind": "bytes",
+      "status": "restricted"
+    },
+    "ni:///sha-256;nF5BgkptrgAG3A1coOD0oslLtGkqRSPlPXKwsje7L8g": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;KJsW2214IDEGoszkCDFzf58gSuuDjqaraMgnIfPPsnU"
+      ],
+      "path": "objects/9c5e41824a6dae0006dc0d5ca0e0f4a2c94bb4692a4523e53d72b0b237bb2fc8",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;nmeq9Igbh3wvSixo1G0WswloElw8yjXfQxmR-YlBx88": {
+      "kind": "bytes",
+      "status": "restricted"
+    },
+    "ni:///sha-256;p7Of5bKTy8AvcPfI5mAZXnU9TYXqR8v-tKhqa8Fo0kg": {
+      "kind": "bytes",
+      "status": "restricted"
+    },
+    "ni:///sha-256;pKaGA9EYxdWfHkVLzYGyAWskTaDkhdLHyoHpFkF8gUA": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;y8OkWHWz916MBawbAxtaGknQhm7AcsOeiV0Nqauj0dY",
+        "ni:///sha-256;78lJzw_XIQUlpLdE_19jp9TV0PLJ3Xzq_TLs4cX--co"
+      ],
+      "path": "objects/a4a68603d118c5d59f1e454bcd81b2016b244da0e485d2c7ca81e916417c8140",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;78lJzw_XIQUlpLdE_19jp9TV0PLJ3Xzq_TLs4cX--co"
+      ],
+      "path": "objects/a677423b683ece26d31ad45a37c323b983c5666836acdbb4bd2d0bec84bca276",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;q2juUtefQm7Ws9Jr_c_UmT02KIKYRz5ADYdN2a5AWTw": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+        "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+        "ni:///sha-256;g-VDYR0MFyg59t4w9nmE5e5TRQ04XmrLm20k6pie1yk"
+      ],
+      "path": "objects/ab68ee52d79f426ed6b3d26bfdcfd4993d36288298473e400d874dd9ae40593c",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;xIAeLEiHbRkDS-y3K3llaC2-DoXydYOqLYup1Ix_AU8": {
+      "kind": "bytes",
+      "status": "restricted"
+    },
+    "ni:///sha-256;xOb5MtvTt3jJdVgE67-U00fIUIAj00uL-hbFslaRDVQ": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+        "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY",
+        "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+        "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE"
+      ],
+      "path": "objects/c4e6f932dbd3b778c9755804ebbf94d347c8508023d34b8bfa16c5b256910d54",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;xQ6rWHcj5nyoOtQSiZAmq4LNXKdkMh9AghNsyd2fOHo": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;y8OkWHWz916MBawbAxtaGknQhm7AcsOeiV0Nqauj0dY",
+        "ni:///sha-256;awFBTugsOvaerCVoUKi0jhv4IgaxgGid_uk-4jT21tI"
+      ],
+      "path": "objects/c50eab587723e67ca83ad412899026ab82cd5ca764321f4082136cc9dd9f387a",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;y8OkWHWz916MBawbAxtaGknQhm7AcsOeiV0Nqauj0dY": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;mv8Ujcu3cDyOn4Kla13Yla6ns2GvAwsBVD_Ju_Gk5Wg",
+        "ni:///sha-256;nF5BgkptrgAG3A1coOD0oslLtGkqRSPlPXKwsje7L8g"
+      ],
+      "path": "objects/cbc3a45875b3f75e8c05ac1b031b5a1a49d0866ec072c39e895d0da9aba3d1d6",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    },
+    "ni:///sha-256;zhMpbCeqlovDhWZhFdMPns-yHhJsEmLWnsrYlY7CFgY": {
+      "kind": "record",
+      "nonpublic_or_historical_dependencies": [
+        "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+        "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo"
+      ],
+      "path": "objects/ce13296c27aa968bc385666115d30f9ecfb21e126c1262d69ecad8958ec21606",
+      "status": "retained-historical-not-in-closed-public-catalog"
+    }
+  },
+  "historical_review_index": null,
+  "manuscript": {
+    "content_ni": "ni:///sha-256;MfxSadpkjXZmswBfmvAYEzDkbZo2_CJfrsgA32SZcz0",
+    "original_editorial_record_ni": "ni:///sha-256;zhMpbCeqlovDhWZhFdMPns-yHhJsEmLWnsrYlY7CFgY",
+    "path": "paper/MANUSCRIPT.md",
+    "public_record_ni": "ni:///sha-256;U41saiLKmnco9lWwS5cxOM6x3TWNsy2tjFJeKvc7SgI"
+  },
+  "scope": "Original scientific and review bytes kept where cleared for public distribution; private administrative records withheld. The live catalog is closed. Historical objects may refer to unavailable dependencies; they do not constitute a closed public review graph. Original reviews do not transfer to editorial or public records.",
+  "source_candidate_catalog_sha256": "7b5b021206891d77758acd107ad8ff99ccbc58f79712237377a999d58a221abc",
+  "source_candidate_commit": "8e07a150797c304366155d7b2f7a528310d1072b",
+  "withheld_objects_count": 16
+}

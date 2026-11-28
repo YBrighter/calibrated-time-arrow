@@ -1,0 +1,44 @@
+{
+  "body": {
+    "content": "ni:///sha-256;cQg8gUU9jfp_2-HQOa0fl-gKbMt9kHSt2vrs_uMz3Gc",
+    "mediaType": "text/plain",
+    "scope": "Unmodified E01 and Z01 finite certificates; stdout exact match",
+    "source": {
+      "access": "available",
+      "locator": "evidence/R01-replay.log"
+    },
+    "title": "R01 exact replay results"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;cQg8gUU9jfp_2-HQOa0fl-gKbMt9kHSt2vrs_uMz3Gc",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;BL60fLNiOIl4oJQbrdy02aAMsi76kFlcDsWflb2J5yI",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;MBLe7FMSLrVKoPt5OOUtzzxXcMioojijmFL8fM24sCM",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;R8G1Kb7OCk7G132GQqh5UUNTPsAyYYJ5Xertm4GD-WA",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;9FZLW4KwqzQ9zPIflgp96i8omMyavRZ0JYkFQmviTKA",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;uGg6Mcv1dlILf5foPDDieU3rZVYGrXK-SsUl9o6_jdI",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;Jfnx-xmIsjAUeh0wktNOCcBp63psbW30azlzufLTbvw",
+      "kind": "bytes"
+    }
+  ]
+}

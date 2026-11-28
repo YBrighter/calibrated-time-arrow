@@ -1,0 +1,37 @@
+binary 3 0 indefinite delta 1/900 pair/reversal 4 4 words 30 gap halving exponent 3
+binary 3 0 ctmc delta 1/900 pair/reversal 3 4 words 30 gap halving exponent 2
+binary 3 1 indefinite delta 1/900 pair/reversal 4 4 words 30 gap halving exponent 3
+binary 3 1 ctmc delta 1/900 pair/reversal 3 4 words 30 gap halving exponent 2
+binary 4 0 indefinite delta 1/1600 pair/reversal 6 6 words 126 gap halving exponent 5
+binary 4 0 ctmc delta 1/1600 pair/reversal 5 6 words 126 gap halving exponent 4
+binary 4 1 indefinite delta 1/1600 pair/reversal 6 6 words 126 gap halving exponent 5
+binary 4 1 ctmc delta 1/1600 pair/reversal 5 6 words 126 gap halving exponent 4
+binary 5 0 indefinite delta 1/2500 pair/reversal 8 8 words 510 gap halving exponent 7
+binary 5 0 ctmc delta 1/2500 pair/reversal 7 8 words 510 gap halving exponent 6
+binary 5 1 indefinite delta 1/2500 pair/reversal 8 8 words 510 gap halving exponent 7
+binary 5 1 ctmc delta 1/2500 pair/reversal 7 8 words 510 gap halving exponent 6
+binary 6 0 indefinite delta 1/3600 pair/reversal 10 10 words 2046 gap halving exponent 9
+binary 6 0 ctmc delta 1/3600 pair/reversal 9 10 words 2046 gap halving exponent 8
+binary 6 1 indefinite delta 1/3600 pair/reversal 10 10 words 2046 gap halving exponent 9
+binary 6 1 ctmc delta 1/3600 pair/reversal 9 10 words 2046 gap halving exponent 8
+rankpad 4 3 indefinite pair/reversal 4 4 words 120
+rankpad 4 3 ctmc pair/reversal 3 4 words 120
+rankpad 4 4 ctmc pair/reversal 2 2 words 20
+rankpad 5 3 indefinite pair/reversal 6 6 words 1092
+rankpad 5 3 ctmc pair/reversal 5 6 words 1092
+rankpad 5 4 indefinite pair/reversal 4 4 words 340
+rankpad 5 4 ctmc pair/reversal 3 4 words 340
+rankpad 5 5 ctmc pair/reversal 2 2 words 30
+rankpad 6 3 indefinite pair/reversal 8 8 words 9840
+rankpad 6 3 ctmc pair/reversal 7 8 words 9840
+rankpad 6 4 indefinite pair/reversal 6 6 words 5460
+rankpad 6 4 ctmc pair/reversal 5 6 words 5460
+rankpad 6 5 indefinite pair/reversal 4 4 words 780
+rankpad 6 5 ctmc pair/reversal 3 4 words 780
+rankpad 6 6 ctmc pair/reversal 2 2 words 42
+near-singular 1/10 det(P),det(Q) 1/100 59/5000 triple-zero gap 1/160000 scaled coefficient 1/14400
+near-singular 1/100 det(P),det(Q) 1/10000 149/500000 triple-zero gap 11/16000000 scaled coefficient 1/14400
+near-singular 1/1000 det(P),det(Q) 1/1000000 1049/50000000 triple-zero gap 111/1600000000 scaled coefficient 1/14400
+duplicate-row exact equal words 510 minimal rank 3 both; positive real eigenvalues by similarity
+SPD nonembeddable matrix Matrix([[19/32, 3/32, 5/16], [3/32, 19/32, 5/16], [5/16, 5/16, 3/8]]) log entry 12 / log(2) = -1/6
+total exact P/Q and P/reversal word comparisons (each word counted once): 46204

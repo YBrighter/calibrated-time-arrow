@@ -1,0 +1,32 @@
+{
+  "body": {
+    "content": "ni:///sha-256;a6YXSZZoQ618vWc9feMqZrG4S-3Nf5vXmhleC9sgnPo",
+    "mediaType": "text/markdown",
+    "scope": "Longer window 2h+1, compact singular floor, explicit constant using b_s; bounded CTMC exit rates; extra uniform contraction for KL rate/testing; nonalias sufficient condition and exact alias example",
+    "source": {
+      "access": "available",
+      "locator": "science/03-rate-and-KL.md"
+    },
+    "title": "Robust calibrated inverse, KL bounds and sampled generator alias obstruction"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;a6YXSZZoQ618vWc9feMqZrG4S-3Nf5vXmhleC9sgnPo",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;bMZH5MUJXNEW_fq7bXdhD6Lb6No2XS8Zr0SQJrrlMm4",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;78lJzw_XIQUlpLdE_19jp9TV0PLJ3Xzq_TLs4cX--co",
+      "kind": "record"
+    }
+  ]
+}

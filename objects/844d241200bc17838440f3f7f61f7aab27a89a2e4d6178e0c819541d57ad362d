@@ -1,0 +1,64 @@
+{
+  "body": {
+    "content": "ni:///sha-256;YU8JiEy1dcmQXlrzEP127khRIgcROrK4kBtBF5etzbM",
+    "mediaType": "application/json",
+    "scope": "Exact source and nested catalog verification, role and dependency selection; not mathematical certification",
+    "source": {
+      "access": "available",
+      "locator": "provenance/manifest.json"
+    },
+    "title": "R01 verified historical source map"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;YU8JiEy1dcmQXlrzEP127khRIgcROrK4kBtBF5etzbM",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;m7D9MBCODM_-gQD6mzEHA_JjQPgdVYvaN8RBfwvNS5I",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;FOff3FGDannaQu9rcNMaQ0Qxauq18B8mW61XIyiwY4o",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;5w34VjnmfnDpEBGKeq1YMh0autDEDkWsZ-5CZnjEPxE",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;StUoTIJRtoeKyh-YYvM__i86x8Jvg_bEdnmTcJlZ2x8",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;BqJjhBA009X4rS74Hup8oM5s_Mb8yuq4rWhd8IpNoj0",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;ScGY5kNsA2cW-UE0vuOUb8RLuI4Cu9LT9OAg-Py00-o",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;-MJFZ8cfu_cl3PdAEoorjSLpgVZWpV8vkOAap9Zo9RU",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;3-ZLrfdrDg3B3Ri_u4muCRZPxJupD_f9UhDDfBPfBSE",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;q2juUtefQm7Ws9Jr_c_UmT02KIKYRz5ADYdN2a5AWTw",
+      "kind": "record"
+    }
+  ]
+}

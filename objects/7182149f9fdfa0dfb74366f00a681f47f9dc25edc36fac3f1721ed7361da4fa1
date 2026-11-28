@@ -1,0 +1,36 @@
+{
+  "body": {
+    "content": "ni:///sha-256;1TJt0X-LEwSLvahENF9EO8vlGV1AosVKRdNxiIhbSDU",
+    "mediaType": "text/markdown",
+    "scope": "Three exact U04 targets; same session, not independent approval",
+    "source": {
+      "access": "available",
+      "locator": "science/01-author-revalidation.md"
+    },
+    "title": "Author-side revalidation and symmetric Hankel proof"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;1TJt0X-LEwSLvahENF9EO8vlGV1AosVKRdNxiIhbSDU",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;E29jmDp_aQOe7guiiX5gx-B0mg3CaBMzdJuloMNWFSE",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;3tGemF8yoKYHN9Hmmv1TGdEVVu5w6HFtR2US_b-QzGU",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;sq5u5FHyZIAU_QKAPRv8yMsxAhk0ow_qlMVeK2P9ilw",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;66a6mkB0p-OI7KGtmK6TzXqnIQNX7Ee9-RxWyLJEUYQ",
+      "kind": "record"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "body": {
+    "content": "ni:///sha-256;qiuN3IlUZKHGPS3MfQmW-OAEHGPmWArY19z6pPkUwR0",
+    "mediaType": "text/markdown",
+    "scope": "Actual Space/GitHub reads and bounded literature snippets; no full priority, formal proof, cross-model or host-certified independence",
+    "source": {
+      "access": "available",
+      "locator": "science/04-provenance-and-limits.md"
+    },
+    "title": "Source scope, real procedure, unknown priority and limits"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;qiuN3IlUZKHGPS3MfQmW-OAEHGPmWArY19z6pPkUwR0",
+      "kind": "bytes"
+    }
+  ]
+}

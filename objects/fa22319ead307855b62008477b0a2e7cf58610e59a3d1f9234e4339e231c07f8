@@ -1,0 +1,26 @@
+# Positive, rapidly mixing binary E-HMMs attaining 2n−2, with an exactly indistinguishable reversible comparator
+P10-U04 · candidate; depends on Theorem 1 only for sharpness/minimality, not for the constructed word identities.
+
+## Construction
+For every integer n≥3 set m=n−1, d_0=n and d_j=j(j+1) for 1≤j≤m. In physical state space R^n, set v_0=(1,...,1)^t, and v_j=(1,...,1,−j,0,...,0)^t with j initial ones, at zero-index j the entry −j. S=[v_0 ... v_m] satisfies S^t S=D=diag(d_j), S^−1=D^−1 S^t. Define coordinate matrices C,B as follows (zero elsewhere):
+
+* For k=0,...,m−2: C_(k,k+1)=1/d_k, C_(k+1,k)=1/d_(k+1).
+* C_(m−1,m)=1/d_(m−1), C_(m,m−1)=0.
+* B_(m−1,m)=1/d_(m−1), B_(m,m−1)=1/d_m.
+
+For 0<δ≤1/(8n), put M_0=E_00/2+δ C, M_1=E_00/2+δ(B−C), and physical transition matrices T_a=S M_a S^−1. Here E_00 has single unit entry at (0,0). Coordinate indices are algebraic modes, not physical states; negative entries in M_1 are allowed. The physical matrices are positive, as proved next.
+
+T_0+T_1= S(E_00+δB)S^−1 is symmetric because DB=B^t D. Since m≥2, B e_0=0, e_0^t B=0. Thus T row sums equal 1 and uniform π is stationary. In an orthonormal mode basis U=S D^−1/2, the perturbations are D^1/2 C D^−1/2 and D^1/2 (B−C)D^−1/2. Every nonzero entry has magnitude 1/sqrt(d_i d_j)≤1 and each row and column has at most two nonzeros; thus their spectral norms are ≤sqrt(||.||_1 ||.||_∞)≤2. Similarity by U is orthogonal, so each physical perturbation entry has magnitude ≤2. The base matrix is J/(2n). All physical labeled entries are in [1/(4n),3/(4n)], so T≥J/(2n) entrywise. Its Doeblin contraction coefficient is ≤1/2 in total variation, uniformly in δ. Therefore the system is not relying on slow hidden relaxation, zeros or deterministic periodicity. Under uniform π, p(w)=e_0^t M_w e_0.
+
+Define reversed labeled matrices T^R_a=T_a^t (the hidden marginal is uniform stationary); their coordinate representation M^R_a=D^−1 M_a^t D. Define the comparator T^Q_a=(T_a+T_a^t)/2 and M^Q_a similarly. Q is exactly jointly time-reversible for state-and-even-label paths and hence reversible in output; R has p_R(w)=p_P(r(w)). All three share the exact same marginal T and positivity bounds. P and Q differ only in the terminal edge in the coordinate representation.
+
+## Exact indistinguishability and witness
+Expand e_0^t M_w e_0 as a sum over mode walks from 0 to 0. Every contributing walk consists of adjacent steps, with possible self-loops at 0. Visiting mode m requires at least m steps to arrive and m to return. Thus for |w|<2m no walk uses the terminal link, and P,Q,R have identical word probabilities, not just the same antisymmetric part. At |w|=2m the unique walk reaching m is 0,1,...,m,m−1,...,0. Other walks contribute equally to P,Q,R. Take w=0^m 1 0^(m−1); forward terminal crossing under label 0 and return under label 1 are both present in P, while the opposite orientation of labels in r(w) yields zero terminal walk weight. Q has half of each terminal coefficient. Therefore
+
+Δ_n(δ)=p_P(w)−p_P(r(w))=δ^(2m)/(d_0 d_m ∏_(j=1)^(m−1) d_j²)>0,
+p_P(w)−p_Q(w)=3Δ_n(δ)/4.
+
+For each n≥3 all reversal equalities up to 2n−3 hold exactly and fail at 2n−2. By Theorem 1 no smaller real linear realization of P is possible (for n'=1 trivially, otherwise 2n'−2<2n−2). Hence P's real representation dimension and minimal hidden-state dimension are exactly n. This family shows the worst-case witness bound is sharp even for positive stationary binary models with uniformly rapidly mixing, reversible *marginal* hidden state dynamics. Full state-and-label process is irreversible because individual labeled matrices are not symmetric. A passive state-dependent sensor of a reversible chain would not have this property; the model allows observations tied to the transition. No claim that a laboratory system implements this exact family, or that time-odd labels should be reversed without sign changes.
+
+## Exact verification
+Run `python methods/check.py` at repository root. Actual outputs in evidence/check-results.json and evidence/run.log. The script uses integer-scaled matrices to exhaust every binary word through 2n−2 for n=3,...,8 at δ=1/(8n); independently multiplies rational physical-state matrices for short words and explicit witnesses; checks positivity, stochasticity, symmetry and comparator identities. It is an author cross-check, not independent scientific review. The proof is the general-n evidence; enumeration only checks selected finite instances.

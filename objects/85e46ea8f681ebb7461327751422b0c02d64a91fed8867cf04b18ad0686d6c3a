@@ -1,0 +1,28 @@
+{
+  "body": {
+    "evidence": [
+      "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+      "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI"
+    ],
+    "object": "ni:///sha-256;bMZH5MUJXNEW_fq7bXdhD6Lb6No2XS8Zr0SQJrrlMm4",
+    "predicate": "supplements",
+    "scope": "Quantitative stability away from singular floor, plus generator alias obstruction and qualified KL-rate lower",
+    "subject": "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo"
+  },
+  "kind": "relation",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;bMZH5MUJXNEW_fq7bXdhD6Lb6No2XS8Zr0SQJrrlMm4",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+      "kind": "record"
+    }
+  ]
+}

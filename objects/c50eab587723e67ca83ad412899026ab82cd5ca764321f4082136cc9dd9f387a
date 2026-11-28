@@ -1,0 +1,28 @@
+{
+  "body": {
+    "content": "ni:///sha-256;kVXQ7RWDKS7muOgW8JMu9f9Ndo-nNuJjwvovz5xhwQk",
+    "mediaType": "text/markdown",
+    "scope": "Fixed positive distinct-row E, common pi, invertible non-DB P, DB PSD Q not necessarily invertible; sharp CTMC examples, restricted terminal architecture upper",
+    "source": {
+      "access": "available",
+      "locator": "science/03B-codimension-one-PSD.md"
+    },
+    "title": "Sharp three-observation comparison for arbitrary n at rank n-1"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;kVXQ7RWDKS7muOgW8JMu9f9Ndo-nNuJjwvovz5xhwQk",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;y8OkWHWz916MBawbAxtaGknQhm7AcsOeiV0Nqauj0dY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;awFBTugsOvaerCVoUKi0jhv4IgaxgGid_uk-4jT21tI",
+      "kind": "record"
+    }
+  ]
+}

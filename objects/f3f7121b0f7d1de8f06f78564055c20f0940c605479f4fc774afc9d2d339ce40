@@ -1,0 +1,24 @@
+{
+  "body": {
+    "content": "ni:///sha-256;KrhbXPTuAuLgIlpEnEsvPxPZoQ2ib1vRT-INZDewb60",
+    "mediaType": "text/markdown",
+    "scope": "Independent real-variable uniform conditional comparison; fixed-model positive predictors and independent reset segments",
+    "source": {
+      "access": "available",
+      "locator": "science/03-renewal-method.md"
+    },
+    "title": "Real all-history reset-renewal predictor bound"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;KrhbXPTuAuLgIlpEnEsvPxPZoQ2ib1vRT-INZDewb60",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;2vnE_1SACSHXOIEtjqgHSFzMuGDF6EKzRt_ygwwuxpo",
+      "kind": "record"
+    }
+  ]
+}

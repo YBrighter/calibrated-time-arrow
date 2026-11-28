@@ -1,0 +1,34 @@
+# Fast mixing does not ensure visible time asymmetry: a sharp small-signal sample exponent
+P10-U04 · candidate proof. Hard scientific dependency: construction in 02-extremal-family.md. All logarithms natural. Here P,Q,R and δ,n,m are as defined there. Let a=8δ≤1/n≤1/3 (we use ≤1/2). Constants below are conservative.
+
+**Theorem 3 (candidate).** For any length L≥1,
+D_KL(P_L || Q_L) ≤ (L/3) a^(4m), and D_KL(P_L || R_L) ≤ (L/3) a^(4m).
+For fixed n≥3, testing the specified reversible Q versus irreversible P from one stationary output trajectory, with each error at most 1/3, requires Ω_n(δ^(−4m)) observations and is possible with O_n(δ^(−4m)) observations. Thus the simple two-hypothesis testing exponent is 4n−4, not a claim of uniform minimax sufficiency over all HMMs. R_L is exactly the reversed P_L.
+
+## Uniform filtering bound, all histories
+The normalized row after history h is x=e_0^t M_h / p_P(h); x_0=1. For the other model use y analogously. For the next symbol s write α=(x M_s)_0, β=(y N_s)_0, x'=x M_s/α, y'=y N_s/β, with N=M^Q or M^R. Both α and β belong to [1/4,3/4]: their physical conditional hidden distributions are probability vectors and each labeled row sum is in this interval by positivity bounds. Each coordinate matrix outside (0,0) has entries on adjacent edges only, of absolute magnitude ≤δ; both models share all prefix coefficients and differ only on the terminal link (each difference has magnitude ≤δ). Define x_j=y_j=0 outside indices when using neighbor bounds; x_0=y_0=1.
+
+Claim 1: |x_j|, |y_j|≤a^j for all j=0,...,m and histories. Initially nonzero only at 0. For j≥1, |x'_j|≤4δ(a^(j−1)+a^(j+1))=0.5(1+a²)a^j≤a^j (missing neighbor may be included as upper bound). Similarly for y. This argument does not presume coordinate vectors are positive.
+
+Claim 2: |x_j−y_j|≤2 a^(2m−j) for j≥1, uniformly over histories. Initially zero; at j=0 difference identically zero. Since m≥2 and root edge is shared, |α−β|≤δ |x_1−y_1|. For j≥1,
+
+x'_j−y'_j = [(x M_s)_j−(y N_s)_j]/α + y'_j (β−α)/α.
+
+Assuming Claim 2, the part due to x−y in numerator has bound 4δ·2(a^(2m−j+1)+a^(2m−j−1)) ≤ (1+a²) a^(2m−j). The normalization term is bounded by 4δ a^j·2 a^(2m−1)=a^(2m+j), i.e. at most a² times a^(2m−j) since j≥1 and a≤1. The coefficient mismatch is zero except j=m−1 or m. At j=m−1 the forcing ≤4δ a^m=0.5 a^(m+1); at j=m it is ≤4δ a^(m−1)=0.5 a^m. Thus in both cases ≤0.5 a^(2m−j). Total ≤(1.5+2a²) a^(2m−j)≤2 a^(2m−j). This proves induction without a history-length factor. In particular |α−β|≤2δ a^(2m−1)=a^(2m)/4.
+
+For Bernoulli distributions, D(p||q)≤χ²(p||q)=(p−q)²/[q(1−q)] (log t≤t−1). Here denominator ≥3/16 and difference ≤a^(2m)/4, so conditional KL≤a^(4m)/3. By chain rule, sum conditional terms over L steps proves both finite-L bounds. Strict positivity gives absolute continuity. No assumption of independent windows is used in the lower bound.
+
+## Testing lower and upper bounds
+By Pinsker, TV(P_L,Q_L)≤sqrt(L a^(4m)/6). Any binary test (randomization permitted) whose type-I and II errors are each ≤1/3 must have TV≥1/3, since the event of selecting P has probabilities differing by ≥1/3. Hence L≥(2/3) a^(−4m). This is a necessary sample length even when both generating matrices are supplied to the statistician. It also implies a worst-case lower bound for a composite problem containing this pair.
+
+For matching exponent at fixed n, use the witness w and reverse from 02. Divide a stationary trajectory into K disjoint blocks of length ℓ=2m, let F_i=1{block=w}−1{block=r(w)}. Then E_P F_i=Δ_n(δ)>0, E_Q F_i=0. |F_i|≤1. The common hidden transition T satisfies total-variation contraction ≤1/2 per unobserved step. For blocks i<j, condition on hidden state at end of block i and its past: block j starts after (j−i−1)ℓ transitions. Conditional expectation of F_j differs from stationary mean by at most 2·(1/2)^((j−i−1)ℓ), because a Markov kernel cannot increase TV and F_j lies in [−1,1]. Multiplication by F_i and integration gives |Cov(F_i,F_j)|≤2·2^(−(j−i−1)ℓ). Consequently Var(K^−1 Σ_i F_i)≤[1+4/(1−2^(−ℓ))]/K≤6/K for ℓ≥4. Classify P when sample mean >Δ/2; Chebyshev bounds each error by 24/(K Δ²). K≥ceil(72/Δ²) suffices. Since Δ=c_n δ^(2m), this gives L=ℓ K=O_n(δ^(−4m)), matching the exponent. The constants are not optimized and grow with n; no claim of sharp uniform dependence on n. This upper test knows Δ, n and w and uses correlated blocks correctly.
+
+## Irreversibility loss from marginalizing the hidden states
+For the full stationary state-and-even-label path (H_0,X_0,H_1,...), reversal swaps T_a(i,j) with T_a(j,i), using uniform π; its length-L KL is L e_joint with
+
+e_joint = (1/n) Σ_(a,i,j) T_a(i,j) log(T_a(i,j)/T_a(j,i)).
+
+Group i<j to get (1/n) Σ_(a,i<j) (u−v) log(u/v). For u,v in [1/(4n),3/(4n)], the mean value theorem gives (4n/3)(u−v)²≤(u−v)log(u/v)≤4n(u−v)². The antisymmetric difference equals δ times a fixed nonzero matrix per label, hence e_joint=Θ_n(δ²). By the KL bound above, limsup_L D(P_L||R_L)/L≤(8δ)^(4m)/3. The ratio of this observed limsup to e_joint is O_n(δ^(4m−2)) as δ→0. Thus an arbitrarily small fraction of path irreversibility can be visible even with fixed n≥3 and a hidden chain with uniform mixing bound. It is an information-theoretic path-KL statement. Identification of physical entropy production needs an actual thermodynamically consistent microscopic model and correct time-reversal parity; not asserted. We do not establish exact observed-KL leading coefficient or whether stronger constraints on emission (state-only, unifilar, local detailed balance) permit same delay/exponent.
+
+## Verification and failure modes
+The exact checker tests the coordinate filtering inequalities in both Q and R, on all binary histories of length≤min(5,2n−2), each with an appended 0, plus six seeded random length-40 histories with appended 0 per n, checking all intermediate prefixes. This is not exhaustive for all histories; the uniform induction is the primary proof. No noisy-data fit, experimental validation, numerical estimate of KL rate, or independent reviewer. No assumption that the general proof is novel. Potential follow-up: state-emitting-only sharp bounds; odd parity/involution; data-driven Hankel-rank inference with uncertainty; optimize c_n and observable-vs-joint loss at fixed physical dissipation; analytic leading coefficient of observed relative entropy rate; independent formalization and targeted novelty search.

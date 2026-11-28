@@ -1,0 +1,28 @@
+{
+  "body": {
+    "evidence": [
+      "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+      "ni:///sha-256;6CGrXkJadFq9xJks_XIsB72ihX5TvksPkUhpd027ksY"
+    ],
+    "object": "ni:///sha-256;xQ6rWHcj5nyoOtQSiZAmq4LNXKdkMh9AghNsyd2fOHo",
+    "predicate": "supplements",
+    "scope": "Extends codimension-one PSD result to arbitrary higher codimension, including singular PSD, as a new candidate",
+    "subject": "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI"
+  },
+  "kind": "relation",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;xQ6rWHcj5nyoOtQSiZAmq4LNXKdkMh9AghNsyd2fOHo",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;6CGrXkJadFq9xJks_XIsB72ihX5TvksPkUhpd027ksY",
+      "kind": "record"
+    }
+  ]
+}

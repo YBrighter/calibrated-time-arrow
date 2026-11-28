@@ -1,0 +1,20 @@
+{
+  "body": {
+    "content": "ni:///sha-256;RPnwBR5qNRh56hcty2v0Je5s6fXWpbvuxVH08Qc9If0",
+    "mediaType": "text/markdown",
+    "scope": "Real finite-dimensional word series p(empty)=1; candidate general theorem, author derivation",
+    "source": {
+      "access": "available",
+      "locator": "science/01-sharp-witness.md"
+    },
+    "title": "Reversal witness ≤ 2n−2"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;RPnwBR5qNRh56hcty2v0Je5s6fXWpbvuxVH08Qc9If0",
+      "kind": "bytes"
+    }
+  ]
+}

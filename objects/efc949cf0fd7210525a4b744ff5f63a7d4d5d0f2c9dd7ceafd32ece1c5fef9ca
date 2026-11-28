@@ -1,0 +1,40 @@
+{
+  "body": {
+    "capabilities": [
+      "finite-dimensional operator algebra",
+      "cyclic diagonal pencils and rational resolvents",
+      "Markov concentration and perturbation bounds",
+      "Python/SymPy exact word calculations",
+      "Git and immutable NI audit"
+    ],
+    "input": "Fixed D02 bytes and fixed positive row-distinct E/pi, transition matrices",
+    "output": "Analytic comparison theorem, scoped predecessor reviews, exact checks, rate/KL bounds and limitations",
+    "scope": "Calibrated stationary finite HMM and exact fixed input; analytic matrix arguments and independent rational examples",
+    "skill": "ni:///sha-256;RvMQBOjY5_1oEO3ybAeCBaZVHCDVjXrnCmcms29BJpU",
+    "title": "Finite word relations, PSD rank growth, oblique compression and exact lower checks"
+  },
+  "kind": "method",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;RvMQBOjY5_1oEO3ybAeCBaZVHCDVjXrnCmcms29BJpU",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;MBLe7FMSLrVKoPt5OOUtzzxXcMioojijmFL8fM24sCM",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;p7Of5bKTy8AvcPfI5mAZXnU9TYXqR8v-tKhqa8Fo0kg",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;n1MOLcB7dlfJ8VcHacNU16weTVJm384I7BXiEsUa0RQ",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;QBqI6h8Hj4PoINzLoK4gVV6-Tcduk88sTaagzIF38IM",
+      "kind": "bytes"
+    }
+  ]
+}

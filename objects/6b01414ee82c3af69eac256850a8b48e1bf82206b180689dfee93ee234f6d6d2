@@ -1,0 +1,40 @@
+{
+  "body": {
+    "content": "ni:///sha-256;nKzMeWEa0B_GeorquHhuoYa6TMuvP7cPWGZAp7044_k",
+    "mediaType": "text/markdown",
+    "scope": "Exact C02 target; rank dichotomy, distinct-row invertible identifiability, duplicate-row minimal counterexample, compactness and near-singular, n=3 PSD/CTMC comparison",
+    "source": {
+      "access": "available",
+      "locator": "science/02-identifiability-review.md"
+    },
+    "title": "Independent proof of C02 calibrated identification and three-state PSD boundary"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;nKzMeWEa0B_GeorquHhuoYa6TMuvP7cPWGZAp7044_k",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;2aL5F6tseUBInd1k3dpVA3PeafjIE3e_6Yh-xyZWR54",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;mv8Ujcu3cDyOn4Kla13Yla6ns2GvAwsBVD_Ju_Gk5Wg",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;nF5BgkptrgAG3A1coOD0oslLtGkqRSPlPXKwsje7L8g",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;wu5x8Y6UdpcUgan3drkJE9ABk1L6XiPlUNztEIAiMvM",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;OhqZGlhHTc4MYSigC1YWj8jvPxfF9iOOy1xlRrveC28",
+      "kind": "bytes"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "body": {
+    "content": "ni:///sha-256;9FZLW4KwqzQ9zPIflgp96i8omMyavRZ0JYkFQmviTKA",
+    "mediaType": "text/plain",
+    "scope": "14 cases, n=3..6, rank padding and two pi choices; exact rational word and stationarity/spectral checks; symbolic 3x3 oblique blocks; not machine proof",
+    "source": {
+      "access": "available",
+      "locator": "evidence/run.log"
+    },
+    "title": "23056 exact word comparisons and symbolic oblique identities"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;9FZLW4KwqzQ9zPIflgp96i8omMyavRZ0JYkFQmviTKA",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;78lJzw_XIQUlpLdE_19jp9TV0PLJ3Xzq_TLs4cX--co",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;MBLe7FMSLrVKoPt5OOUtzzxXcMioojijmFL8fM24sCM",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU",
+      "kind": "bytes"
+    }
+  ]
+}

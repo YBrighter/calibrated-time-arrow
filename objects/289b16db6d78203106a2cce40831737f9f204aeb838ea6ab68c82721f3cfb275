@@ -1,0 +1,36 @@
+{
+  "body": {
+    "capabilities": [
+      "Python and SymPy rational algebra",
+      "Integer prefix propagation",
+      "Finite-dimensional Hilbert-space/symplectic methods",
+      "Markov contraction and renewal decomposition",
+      "Git and immutable NI audit"
+    ],
+    "input": "Fixed source bytes, calibrated E/pi, stationary transition matrices and word lengths",
+    "output": "Exact scoped proof reconstruction, checked word probability comparisons and explicit admissibility boundaries",
+    "scope": "Finite stationary passive HMM, ordinary reversal, exact rational state-coordinate computations and explicit generator proofs; structural local check",
+    "skill": "ni:///sha-256;kK_reDLCfB17Z3n4Itd-IfvMpnIOFye39Uyj1w1vO64",
+    "title": "Calibrated HMM finite-algebra and exact rational verification"
+  },
+  "kind": "method",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;kK_reDLCfB17Z3n4Itd-IfvMpnIOFye39Uyj1w1vO64",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;wu5x8Y6UdpcUgan3drkJE9ABk1L6XiPlUNztEIAiMvM",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;p7Of5bKTy8AvcPfI5mAZXnU9TYXqR8v-tKhqa8Fo0kg",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;OJM5YytPCBhUWJrKvzCcNW873eul8b_yQey0jwBEMQ0",
+      "kind": "bytes"
+    }
+  ]
+}

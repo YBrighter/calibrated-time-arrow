@@ -1,0 +1,230 @@
+{
+  "entry": [
+    {
+      "id": "ni:///sha-256;3tGemF8yoKYHN9Hmmv1TGdEVVu5w6HFtR2US_b-QzGU",
+      "kind": "asset",
+      "name": "extremal-family",
+      "title": "Strictly positive binary sharp family and reversible comparator"
+    },
+    {
+      "id": "ni:///sha-256;E29jmDp_aQOe7guiiX5gx-B0mg3CaBMzdJuloMNWFSE",
+      "kind": "asset",
+      "name": "sharp-witness",
+      "title": "Reversal witness ≤ 2n−2"
+    },
+    {
+      "id": "ni:///sha-256;LqL8P0_8NBwyNFgijxYloqzAo8WBtWd28ItKxNumTVQ",
+      "kind": "asset",
+      "name": "provenance-and-priority",
+      "title": "Source scope, real procedure, unknown priority and limits"
+    },
+    {
+      "id": "ni:///sha-256;sq5u5FHyZIAU_QKAPRv8yMsxAhk0ow_qlMVeK2P9ilw",
+      "kind": "asset",
+      "name": "sample-exponent",
+      "title": "Sharp fixed-n small-signal testing exponent and irreversibility loss"
+    },
+    {
+      "id": "ni:///sha-256;LfYMOvQMZXaSOH-QZ9WslXSOtQt1V1srQHXhpHbRCXg",
+      "kind": "asset",
+      "name": "R01-replay",
+      "title": "R01 exact replay results"
+    },
+    {
+      "id": "ni:///sha-256;U41saiLKmnco9lWwS5cxOM6x3TWNsy2tjFJeKvc7SgI",
+      "kind": "asset",
+      "name": "R01-manuscript-public",
+      "title": "Sharp Comparison Horizons for Calibrated Hidden Markov Observations of Continuous-Time Irreversibility (public selection)"
+    }
+  ],
+  "locators": {
+    "ni:///sha-256;-iIxnq0weFW2IAhHewoufPWGEOWaPR-SNOQzniMcB_g": {
+      "kind": "bytes",
+      "path": "objects/fa22319ead307855b62008477b0a2e7cf58610e59a3d1f9234e4339e231c07f8"
+    },
+    "ni:///sha-256;0fkv0RJ7qtf_1_l-F7hBp_bdfaKrCw0R-4MKAE5T2Vk": {
+      "kind": "bytes",
+      "path": "objects/d1f92fd1127baad7ffd7f97e17b841a7f6dd7da2ab0b0d11fb830a004e53d959"
+    },
+    "ni:///sha-256;1TJt0X-LEwSLvahENF9EO8vlGV1AosVKRdNxiIhbSDU": {
+      "kind": "bytes",
+      "path": "objects/d5326dd17f8b13048bbda844345f443bcbe5195d40a2c54a45d37188885b4835"
+    },
+    "ni:///sha-256;3tGemF8yoKYHN9Hmmv1TGdEVVu5w6HFtR2US_b-QzGU": {
+      "kind": "record",
+      "path": "objects/ded19e985f32a0a60737d1e69afd5319d11556ee70e8716d476512fdbf90cc65"
+    },
+    "ni:///sha-256;47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU": {
+      "kind": "bytes",
+      "path": "objects/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ni:///sha-256;73H1cnk0gxGGvO8tMintAZw3ljs3DfnUP_2wnOQUZiA": {
+      "kind": "bytes",
+      "path": "objects/ef71f5727934831186bcef2d3229ed019c37963b370df9d43ffdb09ce4146620"
+    },
+    "ni:///sha-256;8OrOIwwTsTkISiYDS40wTgtSS2j72p3MDTUk9AntGHI": {
+      "kind": "bytes",
+      "path": "objects/f0eace230c13b139084a26034b8d304e0b524b68fbda9dcc0d3524f409ed1872"
+    },
+    "ni:///sha-256;9FZLW4KwqzQ9zPIflgp96i8omMyavRZ0JYkFQmviTKA": {
+      "kind": "bytes",
+      "path": "evidence/E01-expected.log"
+    },
+    "ni:///sha-256;AkMpYN8Q0ObVmDl3cp6bbwNiyJEKfnwPC612mEm47B0": {
+      "kind": "bytes",
+      "path": "objects/02432960df10d0e6d5983977729e9b6f0362c8910a7e7c0f0bad769849b8ec1d"
+    },
+    "ni:///sha-256;BL60fLNiOIl4oJQbrdy02aAMsi76kFlcDsWflb2J5yI": {
+      "kind": "bytes",
+      "path": "reproduce/run.py"
+    },
+    "ni:///sha-256;C5S9IdRS0_jJCHucMkraYiEDDCUkPFUAaGfz5IAILRg": {
+      "kind": "bytes",
+      "path": "objects/0b94bd21d452d3f8c9087b9c324ada6221030c25243c55006867f3e480082d18"
+    },
+    "ni:///sha-256;E29jmDp_aQOe7guiiX5gx-B0mg3CaBMzdJuloMNWFSE": {
+      "kind": "record",
+      "path": "objects/136f63983a7f69039eee0ba2897e60c7e0749a0dc2681333749ba5a0c3561521"
+    },
+    "ni:///sha-256;IfFqoVGaWG4n8uV36W9VsLZIkiStQ0Sm3GL0E65D1K8": {
+      "kind": "bytes",
+      "path": "objects/21f16aa1519a586e27f2e577e96f55b0b6489224ad4344a6dc62f413ae43d4af"
+    },
+    "ni:///sha-256;JS55HmFKXkwS2IKXiYSykSqEkIkyCVPGoubWmQSpvQY": {
+      "kind": "bytes",
+      "path": "objects/252e791e614a5e4c12d882978984b2912a849089320953c6a2e6d69904a9bd06"
+    },
+    "ni:///sha-256;Jfnx-xmIsjAUeh0wktNOCcBp63psbW30azlzufLTbvw": {
+      "kind": "bytes",
+      "path": "requirements.txt"
+    },
+    "ni:///sha-256;KrhbXPTuAuLgIlpEnEsvPxPZoQ2ib1vRT-INZDewb60": {
+      "kind": "bytes",
+      "path": "objects/2ab85b5cf4ee02e2e0225a449c4b2f3f13d9a10da26f5bd14fe20d6437b06fad"
+    },
+    "ni:///sha-256;LfYMOvQMZXaSOH-QZ9WslXSOtQt1V1srQHXhpHbRCXg": {
+      "kind": "record",
+      "path": "objects/2df60c3af40c657692387f9067d5ac95748eb50b75575b2b4075e1a476d10978"
+    },
+    "ni:///sha-256;LqL8P0_8NBwyNFgijxYloqzAo8WBtWd28ItKxNumTVQ": {
+      "kind": "record",
+      "path": "objects/2ea2fc3f4ffc341c323458228f1625a2acc0a3c581b56776f08b4ac4dba64d54"
+    },
+    "ni:///sha-256;MBLe7FMSLrVKoPt5OOUtzzxXcMioojijmFL8fM24sCM": {
+      "kind": "bytes",
+      "path": "reproduce/check_e01.py"
+    },
+    "ni:///sha-256;MfxSadpkjXZmswBfmvAYEzDkbZo2_CJfrsgA32SZcz0": {
+      "kind": "bytes",
+      "path": "paper/MANUSCRIPT.md"
+    },
+    "ni:///sha-256;NEwIPunHz6tqSI25v1v7VFjecy1ln8IwUFhT7Hsr_JM": {
+      "kind": "bytes",
+      "path": "objects/344c083ee9c7cfab6a488db9bf5bfb5458de732d659fc230505853ec7b2bfc93"
+    },
+    "ni:///sha-256;OJM5YytPCBhUWJrKvzCcNW873eul8b_yQey0jwBEMQ0": {
+      "kind": "bytes",
+      "path": "objects/389339632b4f081854589acabf309c356f3bddeba5f1bff241ecb48f0044310d"
+    },
+    "ni:///sha-256;OhqZGlhHTc4MYSigC1YWj8jvPxfF9iOOy1xlRrveC28": {
+      "kind": "bytes",
+      "path": "objects/3a1a991a58474dce0c6128a00b56168fc8ef3f17c5f6238ecb5c6546bbde0b6f"
+    },
+    "ni:///sha-256;QBqI6h8Hj4PoINzLoK4gVV6-Tcduk88sTaagzIF38IM": {
+      "kind": "bytes",
+      "path": "objects/401a88ea1f078f83e820dccba0ae20555ebe4dc76e93cf2c4da6a0cc8177f083"
+    },
+    "ni:///sha-256;R8G1Kb7OCk7G132GQqh5UUNTPsAyYYJ5Xertm4GD-WA": {
+      "kind": "bytes",
+      "path": "reproduce/check_z01.py"
+    },
+    "ni:///sha-256;RPnwBR5qNRh56hcty2v0Je5s6fXWpbvuxVH08Qc9If0": {
+      "kind": "bytes",
+      "path": "objects/44f9f0051e6a351879ea172dcb6bf425ee6ce9f5d6a5bbeec551f4f1073d21fd"
+    },
+    "ni:///sha-256;RvMQBOjY5_1oEO3ybAeCBaZVHCDVjXrnCmcms29BJpU": {
+      "kind": "bytes",
+      "path": "objects/46f31004e8d8e7fd6810edf26c078205a6551c20d58d7ae70a6726b36f412695"
+    },
+    "ni:///sha-256;TbZcRhsXUDkEqaJFkf1fhOSilhN2K72z6vJXgZYiE6M": {
+      "kind": "bytes",
+      "path": "objects/4db65c461b17503904a9a24591fd5f84e4a29613762bbdb3eaf25781962213a3"
+    },
+    "ni:///sha-256;U41saiLKmnco9lWwS5cxOM6x3TWNsy2tjFJeKvc7SgI": {
+      "kind": "record",
+      "path": "objects/538d6c6a22ca9a7728f655b04b973138ceb1dd358db32dad8c525e2af73b4a02"
+    },
+    "ni:///sha-256;UhfGfD2kJL_zv89-ig7wS3sVoQn7bTDyuIipnIfw540": {
+      "kind": "bytes",
+      "path": "objects/5217c67c3da424bff3bfcf7e8a0ef04b7b15a109fb6d30f2b888a99c87f0e78d"
+    },
+    "ni:///sha-256;YU8JiEy1dcmQXlrzEP127khRIgcROrK4kBtBF5etzbM": {
+      "kind": "bytes",
+      "path": "provenance/manifest.json"
+    },
+    "ni:///sha-256;Yk2SKJNb4vXR7OBJly1WtfCUCVmGlmybGnMyxIaEyi0": {
+      "kind": "bytes",
+      "path": "objects/624d9228935be2f5d1ece049972d56b5f094095986966c9b1a7332c48684ca2d"
+    },
+    "ni:///sha-256;_tRQlkcxjuh3zSK2btgk8tCMtOUbX_KSBCLmCB4LCJw": {
+      "kind": "bytes",
+      "path": "objects/fed4509647318ee877cd22b66ed824f2d08cb4e51b5ff2920422e6081e0b089c"
+    },
+    "ni:///sha-256;a6YXSZZoQ618vWc9feMqZrG4S-3Nf5vXmhleC9sgnPo": {
+      "kind": "bytes",
+      "path": "objects/6ba61749966843ad7cbd673d7de32a66b1b84bedcd7f9bd79a195e0bdb209cfa"
+    },
+    "ni:///sha-256;b7u0sK2y2wMEf4lVXENXinqA3Dq0PFXQmMgP00FPCC0": {
+      "kind": "bytes",
+      "path": "objects/6fbbb4b0adb2db03047f89555c43578a7a80dc3ab43c55d098c80fd3414f082d"
+    },
+    "ni:///sha-256;cQg8gUU9jfp_2-HQOa0fl-gKbMt9kHSt2vrs_uMz3Gc": {
+      "kind": "bytes",
+      "path": "evidence/R01-replay.log"
+    },
+    "ni:///sha-256;kAz4adWrBk-fLLQWiiCkfPyQcAqQY-9iSx454fAplf8": {
+      "kind": "bytes",
+      "path": "objects/900cf869d5ab064f9f2cb4168a20a47cfc90700a9063ef624b1e39e1f02995ff"
+    },
+    "ni:///sha-256;kK_reDLCfB17Z3n4Itd-IfvMpnIOFye39Uyj1w1vO64": {
+      "kind": "bytes",
+      "path": "objects/90afeb7832c27c1d7b6779f822d77e21fbcca6720e1727b7f54ca3d70d6f3bae"
+    },
+    "ni:///sha-256;kVXQ7RWDKS7muOgW8JMu9f9Ndo-nNuJjwvovz5xhwQk": {
+      "kind": "bytes",
+      "path": "objects/9155d0ed1583292ee6b8e816f0932ef5ff4d768fa736e263c2fa2fcf9c61c109"
+    },
+    "ni:///sha-256;lvKTocBDbQBTZirjTBTAUFZF4ZCTuYRSM-NkxlZpHMw": {
+      "kind": "bytes",
+      "path": "objects/96f293a1c0436d0053662ae34c14c0505645e19093b9845233e364c656691ccc"
+    },
+    "ni:///sha-256;nKzMeWEa0B_GeorquHhuoYa6TMuvP7cPWGZAp7044_k": {
+      "kind": "bytes",
+      "path": "objects/9caccc79611ad01fc67a8aeab8786ea186ba4ccbaf3fb70f586640a7bd38e3f9"
+    },
+    "ni:///sha-256;pwUhxy0KCJanLmvVvBPO-w0KWrULwtHPm56ihJqzhjY": {
+      "kind": "bytes",
+      "path": "objects/a70521c72d0a0896a72e6bd5bc13cefb0d0a5ab50bc2d1cf9b9ea2849ab38636"
+    },
+    "ni:///sha-256;qiuN3IlUZKHGPS3MfQmW-OAEHGPmWArY19z6pPkUwR0": {
+      "kind": "bytes",
+      "path": "objects/aa2b8ddc895464a1c63d2dcc7d0996f8e0041c63e6580ad8d7dcfaa4f914c11d"
+    },
+    "ni:///sha-256;rV0-Ne6ZmkCpzQkA621fw9MMAlmnk1chCMDy8Y89250": {
+      "kind": "bytes",
+      "path": "objects/ad5d3e35ee999a40a9cd0900eb6d5fc3d30c0259a793572108c0f2f18f3ddb9d"
+    },
+    "ni:///sha-256;sq5u5FHyZIAU_QKAPRv8yMsxAhk0ow_qlMVeK2P9ilw": {
+      "kind": "record",
+      "path": "objects/b2ae6ee451f2648014fd02803d1bfcc8cb31021934a30fea94c55e2b63fd8a5c"
+    },
+    "ni:///sha-256;uGg6Mcv1dlILf5foPDDieU3rZVYGrXK-SsUl9o6_jdI": {
+      "kind": "bytes",
+      "path": "evidence/Z01-expected.log"
+    },
+    "ni:///sha-256;wu5x8Y6UdpcUgan3drkJE9ABk1L6XiPlUNztEIAiMvM": {
+      "kind": "bytes",
+      "path": "objects/c2ee71f18e9476971481a9f776b90913d0019352fa5e23e550dced10802232f3"
+    }
+  }
+}

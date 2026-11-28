@@ -1,0 +1,36 @@
+{
+  "body": {
+    "content": "ni:///sha-256;Yk2SKJNb4vXR7OBJly1WtfCUCVmGlmybGnMyxIaEyi0",
+    "mediaType": "text/markdown",
+    "scope": "Exact C02 target; all-rank existence, rank2 arbitrary E/pi, full rank arbitrary E/pi, symplectic upper, minimality, all-history KL and sample exponent; ordinary discrete time",
+    "source": {
+      "access": "available",
+      "locator": "science/01-sharp-review.md"
+    },
+    "title": "Independent proof of C02 calibrated sharp finite horizon"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;Yk2SKJNb4vXR7OBJly1WtfCUCVmGlmybGnMyxIaEyi0",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;8WPWs-9gd2kvyKoIFvYEuztFk7xXgVT8TEEVXcfZ1zc",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;nF5BgkptrgAG3A1coOD0oslLtGkqRSPlPXKwsje7L8g",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;wu5x8Y6UdpcUgan3drkJE9ABk1L6XiPlUNztEIAiMvM",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;OhqZGlhHTc4MYSigC1YWj8jvPxfF9iOOy1xlRrveC28",
+      "kind": "bytes"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "body": {
+    "capabilities": [
+      "analytic finite-word relations",
+      "rank and kernel argument",
+      "cyclic pencils and rational function squares",
+      "operator perturbation and logarithm",
+      "Markov concentration",
+      "exact rational/symbolic checks",
+      "Git and immutable NI verification"
+    ],
+    "input": "fixed E01 v0, E01 proofs, E and common pi under stated hypotheses",
+    "output": "scoped exact reviews, independent derivations, finite evidence and receipt",
+    "scope": "Bounded final review of exact E01 candidates and evidence",
+    "skill": "ni:///sha-256;TbZcRhsXUDkEqaJFkf1fhOSilhN2K72z6vJXgZYiE6M",
+    "title": "Independent calibrated word-space, oblique resolvent and stability audit"
+  },
+  "kind": "method",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;TbZcRhsXUDkEqaJFkf1fhOSilhN2K72z6vJXgZYiE6M",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;R8G1Kb7OCk7G132GQqh5UUNTPsAyYYJ5Xertm4GD-WA",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;p7Of5bKTy8AvcPfI5mAZXnU9TYXqR8v-tKhqa8Fo0kg",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;3_KpTrwTODY53bfCX5lRMF5Pwrm8CC_24XupmxQuZco",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;C5S9IdRS0_jJCHucMkraYiEDDCUkPFUAaGfz5IAILRg",
+      "kind": "bytes"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "body": {
+    "content": "ni:///sha-256;pwUhxy0KCJanLmvVvBPO-w0KWrULwtHPm56ihJqzhjY",
+    "mediaType": "text/markdown",
+    "scope": "Long-word inverse Lipschitz, bounded exit rate floor, exact alias, sufficient nonalias, conditional KL and minimax threshold law",
+    "source": {
+      "access": "available",
+      "locator": "science/02-rate-review.md"
+    },
+    "title": "Independent proof audit of rate and long-window stability"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;pwUhxy0KCJanLmvVvBPO-w0KWrULwtHPm56ihJqzhjY",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;xOb5MtvTt3jJdVgE67-U00fIUIAj00uL-hbFslaRDVQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+      "kind": "record"
+    }
+  ]
+}

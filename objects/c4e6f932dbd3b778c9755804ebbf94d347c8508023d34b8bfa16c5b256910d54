@@ -1,0 +1,36 @@
+{
+  "body": {
+    "content": "ni:///sha-256;lvKTocBDbQBTZirjTBTAUFZF4ZCTuYRSM-NkxlZpHMw",
+    "mediaType": "text/markdown",
+    "scope": "Word relation, growth, rank-one and rank-two, common maps, oblique endgame, genuine CTMC lower; exact scope and comparison/reversal distinction",
+    "source": {
+      "access": "available",
+      "locator": "science/01-PSD-review.md"
+    },
+    "title": "Independent proof audit of SPD and singular PSD comparison horizon"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;lvKTocBDbQBTZirjTBTAUFZF4ZCTuYRSM-NkxlZpHMw",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE",
+      "kind": "record"
+    }
+  ]
+}

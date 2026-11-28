@@ -1,0 +1,10 @@
+n=4 nonuniform new calibration: (1, 2, 0, 0)
+n=4 nonuniform new calibration: (2, 4, 0, 0)
+n=4 nonuniform new calibration: (3, 8, 0, 0)
+n=4 nonuniform new calibration: (4, 16, 0, 0)
+n=4 nonuniform new calibration: (5, 32, 32, 0)
+n=4 nonuniform new calibration: (6, 64, 64, 32)
+oblique 4D exact factor and root cofactor checks: 1/2 3/5
+oblique 4D exact factor and root cofactor checks: 0 2/3
+oblique 4D exact factor and root cofactor checks: -1/4 1/2
+independent finite checks PASS; not a proof of universal theorem

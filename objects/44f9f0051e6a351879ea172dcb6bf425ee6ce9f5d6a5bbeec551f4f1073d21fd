@@ -1,0 +1,25 @@
+# Sharp reversal-witness bound for finite-dimensional word series
+P10-U04 · candidate mathematical result; author derivation, not independently reviewed.
+
+## Question and scope
+Given a finite alphabet Σ, real n×n matrices T_a and real columns α,β, define p(w)=α^t T_{w1}...T_{wk}β, p(ε)=1. No positivity or stationarity is needed for Theorem 1. For an edge-emitting HMM (E-HMM), T_a(i,j)=P(X_t=a,H_{t+1}=j|H_t=i), all entries nonnegative, T=Σ_a T_a row-stochastic, α=stationary distribution as column, β=ones. The stationary output is reversible iff p(w)=p(reverse(w)) for all finite words. Reversal here keeps the symbol value fixed (even parity); it does not invert a physical odd observable. The dimension n may be replaced by the least real linear-representation dimension (Hankel rank, classical realization result; not needed in proof).
+
+**Theorem 1 (candidate).** For n≥2, equality p(w)=p(reverse(w)) on all words of length at most 2n−2 implies equality on all words. For n=1 equality is automatic. Thus any irreversible E-HMM with at most n hidden states has a witness of length ≤2n−2. For stationary binary output with n≤2 no such witness exists at any length: stationarity implies p(01)=p(10) by summing either the row or column marginal for symbol 0; length-one and identical-letter words are palindromes, and Theorem 1 applies. Sharpness for binary stationary n≥3 is established in 02-extremal-family.md.
+
+## Proof
+Write r(w) for reversal. In R^(2n) define
+
+z(w)=(T_w β, T_{r(w)}^t α), z(ε)=(β,α), A_a=diag(T_a,T_a^t).
+
+Then z(aw)=A_a z(w). The bilinear form Ω((f,g),(h,k))=g^t h−k^t f is skew-symmetric and nondegenerate. Direct substitution proves Ω(A_a x,y)=Ω(x,A_a y), and
+
+Ω(z(u),z(v))=p(r(u)v)−p(r(v)u).
+
+Let W_j=span{z(w): |w|≤j}. These spaces are nested; W_(j+1)=W_j+Σ_a A_a W_j. If W_j=W_(j+1), all later spaces coincide. Since p(ε)=1, dim W_0=1. Under the hypothesis, W_(n−1) is isotropic (Ω vanishes on it), since any two generating words have total length ≤2n−2. A nondegenerate skew form in dimension 2n has isotropic subspace dimension at most n: W⊂W^⊥ and dim W+dim W^⊥=2n.
+
+If any W_j=W_(j+1) for 0≤j<n−1, the reachable span is already isotropic and Ω(z(ε),z(w))=0 for all w. Otherwise all n−1 inclusions are strict, so dim W_(n−1)≥n. By isotropy it is exactly n, W=W_(n−1)=W^⊥, and U=W_(n−2) has dimension n−1. For every symbol a, A_a U⊂W. Choose x∈W with W=U⊕Rx. To prove A_a W⊂W, for y∈U use Ω(A_a x,y)=Ω(x,A_a y)=0; also Ω(A_a x,x)=Ω(x,A_a x)=−Ω(A_a x,x)=0 over R. Consequently A_a x∈W^⊥=W. Hence W is invariant under all letters, includes every z(w), and Ω(z(ε),z(w))=0. This is exactly p(w)=p(r(w)), proving the assertion. For n=1 all scalar products commute. □
+
+The proof explains the saving of one letter over the generic 2n−1 bound for equivalence of two unrelated n-dimensional representations: the forward and reversed representations are paired by a skew form and each generator is self-adjoint with respect to this form. In the critical isotropic dimension, a codimension-one reachable layer and skew self-adjointness force closure.
+
+## Reusable algorithm and limitations
+Build independent z(w) vectors breadth-first using exact linear algebra; retain actual words, not only row operations. At each depth j≤n−1 evaluate Ω on basis pairs. If nonzero, return r(u)v as witness (length≤2j), with p values. If the span stops growing or reaches the final layer and all pairings vanish, return algebraic proof of reversibility by Theorem 1. Keeping at most 2n basis vectors, incremental elimination costs polynomially many arithmetic operations (coarse O(|Σ| n^4), no bit-size claim); exact rational inputs yield a certificate. This algorithm is a design deduced from proof, not implemented in this round; the actual check script exhausts words in small constructed cases. Exact known model, not noisy estimated probabilities; floating rank can be ill-conditioned. The general equivalence algorithm and reversal representation are known; targeted search did not establish originality of the refined bound. No independent proof audit or Lean formalization performed.

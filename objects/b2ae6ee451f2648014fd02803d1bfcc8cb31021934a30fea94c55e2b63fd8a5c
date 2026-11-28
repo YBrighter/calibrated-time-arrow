@@ -1,0 +1,24 @@
+{
+  "body": {
+    "content": "ni:///sha-256;_tRQlkcxjuh3zSK2btgk8tCMtOUbX_KSBCLmCB4LCJw",
+    "mediaType": "text/markdown",
+    "scope": "Specified P,Q,R family; single stationary output trajectory, two simple hypotheses, fixed n, δ→0",
+    "source": {
+      "access": "available",
+      "locator": "science/03-sample-complexity.md"
+    },
+    "title": "Sharp fixed-n small-signal testing exponent and irreversibility loss"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;_tRQlkcxjuh3zSK2btgk8tCMtOUbX_KSBCLmCB4LCJw",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;3tGemF8yoKYHN9Hmmv1TGdEVVu5w6HFtR2US_b-QzGU",
+      "kind": "record"
+    }
+  ]
+}

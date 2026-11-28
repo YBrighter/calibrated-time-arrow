@@ -1,0 +1,17 @@
+# New B03 proof: real reset-renewal predictive comparison
+
+This independently strengthens confidence in the all-history analytic small-signal mechanism. It uses real probability rather than complex analysis, and applies to independent reset-segment processes with positive conditional observation probabilities, not only the affine matrix proof.
+
+Fix two stationary state-emitting HMMs with kernels P_e=(1-e)J_pi+e B and Q_e=(1-e)J_rho+e C, B,C stochastic, pi B=pi, rho C=rho, fixed sensors whose entries >=c>0. Different hidden dimensions allowed. Real e in (0,1). Let b_s(w) and d_s(w) be stationary word laws of length s under B and C without resets. Suppose b_s=d_s for all words of lengths s<=h. Then for any finite observation history and next letter, the conditional probabilities for P_e and Q_e differ O(e^h) uniformly as e->0. All constants fixed by c,h. No assumption of independence of observed words. No need for polynomial agreement beyond segment equality.
+
+Proof. Generate each hidden transition via independent reset coin (probability 1-e) and otherwise B; at reset independently draw pi. Let p_t be prefix likelihood of a particular observed word of length t, p_0=1. Partition by the location of the last reset (between observations) or absence of reset. If suffix has length s<t, its probability weight is (1-e)e^(s-1), suffix starts fresh, prior prefix unaffected; if s=t there is no reset. Hence
+
+p_t=(1-e) sum_{s=1}^{t-1} e^(s-1) p_(t-s) b_s(w_suffix) + e^(t-1)b_t(w).
+
+Define u_i=p_i/p_(i-1), similarly v_i for Q. Every conditional probability along any history lies in [c,1]. Dividing by p_(t-1) expresses each summand as b_s times reciprocal of product of the previous s-1 predictors (empty product 1), times the same reset weight. For s<=h, b_s=d_s; the difference of reciprocal products (s-1 factors) by telescoping is <=(s-1)c^(-s) M_(t-1), where M_(t-1)=max_{i<t}|u_i-v_i|. This estimate includes the final no-reset term when t<=h, with coefficient e^(t-1) rather than (1-e)e^(t-1); bounding each by e^(s-1) works. For s>h use absolute bound 2 c^(-(s-1)) since b_s,d_s<=1. Therefore
+
+|u_t-v_t| <= A(e) M_(t-1) + B(e),
+A(e) <= c^(-1) sum_{j>=1} j(e/c)^j = c^(-1)(e/c)/(1-e/c)^2,
+B(e) <= 2 sum_{j>=h}(e/c)^j = 2(e/c)^h/(1-e/c).
+
+Choose e small enough A(e)<=1/2 and e/c<=1/2. Base t=1 equal; induction gives all |u_t-v_t|<=2 B(e)<=8(e/c)^h. Uniform over history and next letter since arbitrary word chosen. Conditional KL bound <=sum_a (u(a)-v(a))^2/v(a) <=(|alphabet|/c)*64(e/c)^(2h). Chain rule and Pinsker give same trajectory sample lower exponent. All hypotheses are explicit; for arbitrary independent reset segments it suffices that segment laws factor at reset boundaries and conditional observation lower bound holds. For affine stochastic P(z)=J+zK on some real interval [0,z0], fix B=P(z0); e=z/z0. Short polynomial agreement implies stationary segment equality at z0. Thus this method covers the A04 passive pair and B03 new pair, and also extends to general finite-emission renewal models satisfying the factorization; not claiming arbitrary edge reset contracts without checking whether segment emissions straddle reset. Unlike complex argument, this yields explicit simple constants for real reset weights, but these are not dimension-uniform or sharp. No numerical approximation used in derivation. New method evidence is the proof; finite word enumeration elsewhere does not substitute for uniform induction.

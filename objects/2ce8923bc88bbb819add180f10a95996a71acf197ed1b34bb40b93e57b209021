@@ -1,0 +1,40 @@
+{
+  "body": {
+    "content": "ni:///sha-256;uGg6Mcv1dlILf5foPDDieU3rZVYGrXK-SsUl9o6_jdI",
+    "mediaType": "text/plain",
+    "scope": "E01 14 cases 23056 words replay byte-identical; new nonuniform n=4 126 words and three 4D exact oblique checks; not general proof",
+    "source": {
+      "access": "available",
+      "locator": "evidence/independent.log"
+    },
+    "title": "Reproduced E01 finite evidence plus independent exact checks"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;uGg6Mcv1dlILf5foPDDieU3rZVYGrXK-SsUl9o6_jdI",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;R8G1Kb7OCk7G132GQqh5UUNTPsAyYYJ5Xertm4GD-WA",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;9FZLW4KwqzQ9zPIflgp96i8omMyavRZ0JYkFQmviTKA",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;MBLe7FMSLrVKoPt5OOUtzzxXcMioojijmFL8fM24sCM",
+      "kind": "bytes"
+    }
+  ]
+}

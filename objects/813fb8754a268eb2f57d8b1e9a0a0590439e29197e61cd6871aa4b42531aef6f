@@ -1,0 +1,24 @@
+{
+  "body": {
+    "content": "ni:///sha-256;b7u0sK2y2wMEf4lVXENXinqA3Dq0PFXQmMgP00FPCC0",
+    "mediaType": "text/markdown",
+    "scope": "Stationary n>=3 state-emitting finite HMM, even symbols, rank(E)=k; exact maximum 2(n-k+1) for 2<=k<=n, strictly positive examples; analytic CTMC binary extension",
+    "source": {
+      "access": "available",
+      "locator": "science/02-passive-rank.md"
+    },
+    "title": "Sharp passive state-emitting reversal witness spectrum by emission rank"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;b7u0sK2y2wMEf4lVXENXinqA3Dq0PFXQmMgP00FPCC0",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;cYIUn5_foN-3Q2bwCmgfR_ncJe3Db6w_FyHtc2HaT6E",
+      "kind": "record"
+    }
+  ]
+}

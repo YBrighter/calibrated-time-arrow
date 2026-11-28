@@ -1,0 +1,32 @@
+{
+  "body": {
+    "content": "ni:///sha-256;UhfGfD2kJL_zv89-ig7wS3sVoQn7bTDyuIipnIfw540",
+    "mediaType": "text/markdown",
+    "scope": "Evidence details, corrected local parser/checkout diagnostics, nonblind independence, no priority or formal verification",
+    "source": {
+      "access": "available",
+      "locator": "science/03-evidence-and-scope.md"
+    },
+    "title": "Reproduction, acquisition and scope record"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;UhfGfD2kJL_zv89-ig7wS3sVoQn7bTDyuIipnIfw540",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;GBvI_Afgo00oAV6YHTGexAoMmHhZrqCPwpBYJSQCick",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE",
+      "kind": "record"
+    }
+  ]
+}

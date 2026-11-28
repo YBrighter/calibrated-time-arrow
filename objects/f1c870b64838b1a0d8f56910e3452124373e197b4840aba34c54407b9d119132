@@ -1,0 +1,40 @@
+{
+  "body": {
+    "content": "ni:///sha-256;rV0-Ne6ZmkCpzQkA621fw9MMAlmnk1chCMDy8Y89250",
+    "mediaType": "text/markdown",
+    "scope": "Fixed positive distinct-row E and positive common pi, n>=3,2<=r<n, nonsingular non-DB P, DB PSD Q (possibly singular). General analytic upper, CTMC sharpness, singular kernel and oblique endgame; new candidate",
+    "source": {
+      "access": "available",
+      "locator": "science/01-general-PSD-horizon.md"
+    },
+    "title": "Sharp general PSD comparison length 2(n-r)+1, including singular nulls"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;rV0-Ne6ZmkCpzQkA621fw9MMAlmnk1chCMDy8Y89250",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;6CGrXkJadFq9xJks_XIsB72ihX5TvksPkUhpd027ksY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;mv8Ujcu3cDyOn4Kla13Yla6ns2GvAwsBVD_Ju_Gk5Wg",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;awFBTugsOvaerCVoUKi0jhv4IgaxgGid_uk-4jT21tI",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;78lJzw_XIQUlpLdE_19jp9TV0PLJ3Xzq_TLs4cX--co",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY",
+      "kind": "record"
+    }
+  ]
+}

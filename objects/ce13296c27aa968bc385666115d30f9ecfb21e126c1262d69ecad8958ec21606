@@ -1,0 +1,28 @@
+{
+  "body": {
+    "content": "ni:///sha-256;MfxSadpkjXZmswBfmvAYEzDkbZo2_CJfrsgA32SZcz0",
+    "mediaType": "text/markdown",
+    "scope": "Editorial synthesis of original source proofs; finite exact comparison, rank-class sharpness, sampling aliasing, longer-window inverse and conditional KL; original reviews do not transfer",
+    "source": {
+      "access": "available",
+      "locator": "paper/MANUSCRIPT.md"
+    },
+    "title": "Sharp Comparison Horizons for Calibrated Hidden Markov Observations of Continuous-Time Irreversibility"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;MfxSadpkjXZmswBfmvAYEzDkbZo2_CJfrsgA32SZcz0",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+      "kind": "record"
+    }
+  ]
+}

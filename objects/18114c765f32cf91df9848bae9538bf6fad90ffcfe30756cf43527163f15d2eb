@@ -1,0 +1,27 @@
+{
+  "body": {
+    "evidence": [
+      "ni:///sha-256;hE0kEgC8F4OEQPP39h96qyeomi5NYXjgyBlUHVetNi0"
+    ],
+    "object": "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+    "predicate": "related",
+    "scope": "R01 restates and organizes the precise source proof; new manuscript, no transfer of old review status",
+    "subject": "ni:///sha-256;zhMpbCeqlovDhWZhFdMPns-yHhJsEmLWnsrYlY7CFgY"
+  },
+  "kind": "relation",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;zhMpbCeqlovDhWZhFdMPns-yHhJsEmLWnsrYlY7CFgY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;hE0kEgC8F4OEQPP39h96qyeomi5NYXjgyBlUHVetNi0",
+      "kind": "record"
+    }
+  ]
+}

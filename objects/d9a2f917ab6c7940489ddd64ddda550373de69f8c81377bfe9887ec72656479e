@@ -1,0 +1,36 @@
+{
+  "body": {
+    "content": "ni:///sha-256;NEwIPunHz6tqSI25v1v7VFjecy1ln8IwUFhT7Hsr_JM",
+    "mediaType": "text/markdown",
+    "scope": "Rank-deficient fixed sensor singular hidden exact invisibility, repeated-row minimal invertible exact equivalence, distinct/invertible identification, n=3 same E/pi PSD comparator horizon3 and sampled CTMC example",
+    "source": {
+      "access": "available",
+      "locator": "science/03-identifiability-and-spectrum.md"
+    },
+    "title": "Hidden identifiability dichotomy, invisible pairs and sharp three-state PSD obstruction"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;NEwIPunHz6tqSI25v1v7VFjecy1ln8IwUFhT7Hsr_JM",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;8WPWs-9gd2kvyKoIFvYEuztFk7xXgVT8TEEVXcfZ1zc",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;8_cSGw99Hejwb3hWQFXCDwlAxgVHn0_HdK_J0tM5zkA",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;kAz4adWrBk-fLLQWiiCkfPyQcAqQY-9iSx454fAplf8",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;AkMpYN8Q0ObVmDl3cp6bbwNiyJEKfnwPC612mEm47B0",
+      "kind": "bytes"
+    }
+  ]
+}

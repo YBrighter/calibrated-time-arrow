@@ -1,0 +1,10 @@
+{
+  "catalogs": [
+    {
+      "location": "repository-snapshot",
+      "path": "catalog.json",
+      "sha256": "7b5b021206891d77758acd107ad8ff99ccbc58f79712237377a999d58a221abc"
+    }
+  ],
+  "provenance": "provenance/manifest.json"
+}

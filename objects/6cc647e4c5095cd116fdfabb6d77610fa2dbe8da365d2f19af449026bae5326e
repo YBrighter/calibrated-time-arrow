@@ -1,0 +1,36 @@
+{
+  "body": {
+    "content": "ni:///sha-256;IfFqoVGaWG4n8uV36W9VsLZIkiStQ0Sm3GL0E65D1K8",
+    "mediaType": "text/markdown",
+    "scope": "Rank-deficient positive E, n>=3, P_t/Q_t invertible and positive fast mixing, fixed nonzero flux, KL O(T t²), singular floor Theta(t²), explicit three-state Theta(t^-2), no general latent minimax or CTMC requirement",
+    "source": {
+      "access": "available",
+      "locator": "science/03C-near-singular-KL.md"
+    },
+    "title": "Near-singular fixed hidden flux with uniform all-history KL and sharp three-state sample rate"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;IfFqoVGaWG4n8uV36W9VsLZIkiStQ0Sm3GL0E65D1K8",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;awFBTugsOvaerCVoUKi0jhv4IgaxgGid_uk-4jT21tI",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;nF5BgkptrgAG3A1coOD0oslLtGkqRSPlPXKwsje7L8g",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;wu5x8Y6UdpcUgan3drkJE9ABk1L6XiPlUNztEIAiMvM",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;OhqZGlhHTc4MYSigC1YWj8jvPxfF9iOOy1xlRrveC28",
+      "kind": "bytes"
+    }
+  ]
+}

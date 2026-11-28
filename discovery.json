@@ -1,0 +1,10 @@
+{
+  "catalogs": [
+    {
+      "path": "catalog.json",
+      "purpose": "Closed public selection",
+      "sha256": "912bac929a625d180a7f0fb11058dfdb483f8e943c2c8980d4200868b5e84297"
+    }
+  ],
+  "layout": "ans-local-discovery/0.1"
+}

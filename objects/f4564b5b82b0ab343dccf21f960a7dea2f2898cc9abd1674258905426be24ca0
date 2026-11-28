@@ -1,0 +1,16 @@
+n 3 rank 2 pair first 3 reversal first 4 words 30
+n 3 rank 2 pair first 3 reversal first 4 words 30
+n 4 rank 2 pair first 5 reversal first 6 words 126
+n 4 rank 2 pair first 5 reversal first 6 words 126
+n 5 rank 2 pair first 7 reversal first 8 words 510
+n 5 rank 2 pair first 7 reversal first 8 words 510
+n 6 rank 2 pair first 9 reversal first 10 words 2046
+n 6 rank 2 pair first 9 reversal first 10 words 2046
+n 4 rank 3 pair first 3 reversal first 4 words 120
+n 5 rank 3 pair first 5 reversal first 6 words 1092
+n 5 rank 4 pair first 3 reversal first 4 words 340
+n 6 rank 3 pair first 7 reversal first 8 words 9840
+n 6 rank 4 pair first 5 reversal first 6 words 5460
+n 6 rank 5 pair first 3 reversal first 4 words 780
+TOTAL 23056
+symbolic oblique block, affine resolvent factors, Gram norm: pass

@@ -1,0 +1,32 @@
+{
+  "body": {
+    "content": "ni:///sha-256;JS55HmFKXkwS2IKXiYSykSqEkIkyCVPGoubWmQSpvQY",
+    "mediaType": "text/markdown",
+    "scope": "For all n>=3, rank 2<=r<=n existential; any distinct binary E and positive pi; full rank any E,pi; discrete-time DB, fixed-family sample exponent",
+    "source": {
+      "access": "available",
+      "locator": "science/02-calibrated-sharp.md"
+    },
+    "title": "Same fixed calibrated sensor and stationary distribution: sharp rank horizon and simple testing exponent"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;JS55HmFKXkwS2IKXiYSykSqEkIkyCVPGoubWmQSpvQY",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;8_cSGw99Hejwb3hWQFXCDwlAxgVHn0_HdK_J0tM5zkA",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;kAz4adWrBk-fLLQWiiCkfPyQcAqQY-9iSx454fAplf8",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;AkMpYN8Q0ObVmDl3cp6bbwNiyJEKfnwPC612mEm47B0",
+      "kind": "bytes"
+    }
+  ]
+}

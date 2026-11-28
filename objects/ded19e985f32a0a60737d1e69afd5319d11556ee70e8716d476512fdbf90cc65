@@ -1,0 +1,24 @@
+{
+  "body": {
+    "content": "ni:///sha-256;-iIxnq0weFW2IAhHewoufPWGEOWaPR-SNOQzniMcB_g",
+    "mediaType": "text/markdown",
+    "scope": "n≥3, stationary edge-emitting HMM, even labels, δ in (0,1/(8n)]",
+    "source": {
+      "access": "available",
+      "locator": "science/02-extremal-family.md"
+    },
+    "title": "Strictly positive binary sharp family and reversible comparator"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;-iIxnq0weFW2IAhHewoufPWGEOWaPR-SNOQzniMcB_g",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;E29jmDp_aQOe7guiiX5gx-B0mg3CaBMzdJuloMNWFSE",
+      "kind": "record"
+    }
+  ]
+}

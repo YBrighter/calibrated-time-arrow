@@ -1,0 +1,36 @@
+{
+  "body": {
+    "content": "ni:///sha-256;8OrOIwwTsTkISiYDS40wTgtSS2j72p3MDTUk9AntGHI",
+    "mediaType": "text/markdown",
+    "scope": "For n>=3,2<=r<n, first pair ell-1, reversal ell, simple sample exponent 2(ell-2); arbitrary rank2 distinct E/pi, existential intermediate ranks; generator rates not uniformly bounded",
+    "source": {
+      "access": "available",
+      "locator": "science/03A-ctmc-lower.md"
+    },
+    "title": "All-rank common-calibration sampled CTMC lower horizon and fixed-pair exponent"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;8OrOIwwTsTkISiYDS40wTgtSS2j72p3MDTUk9AntGHI",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;mv8Ujcu3cDyOn4Kla13Yla6ns2GvAwsBVD_Ju_Gk5Wg",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;nF5BgkptrgAG3A1coOD0oslLtGkqRSPlPXKwsje7L8g",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;wu5x8Y6UdpcUgan3drkJE9ABk1L6XiPlUNztEIAiMvM",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;OhqZGlhHTc4MYSigC1YWj8jvPxfF9iOOy1xlRrveC28",
+      "kind": "bytes"
+    }
+  ]
+}

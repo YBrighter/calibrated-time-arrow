@@ -1,0 +1,33 @@
+# Z01 独立数学复核：有界速率、稳定性、混叠与检验
+
+目标 `ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo`。数学正确性 accept（明确限定长窗口、共同奇异值下限、混合与局部备择条件），不接受将其外推至精确最短窗或一般生成元 flux。以下重推。
+
+## 长窗口逆界
+
+仍固定 E/pi，h=n−r+1，L=2h+1。S_s=共同平稳行随机 K、σ_min(K)≥s>0 的紧类，假设非空。P、Q 在此处只是两任意 K/K'，不假定 Q 对称。B_K 列为长度≤h 全词向量，C_K=B_{K*}。二者满行秩（见 01 增长证明），连续性与紧性给共同 b=min_{K∈S_s} σ_n(B_K)>0，因 K* 仍属 S_s 也控制 C。m 列数；每列在 [0,1]^n，算子范数≤√m。D_a,K 收缩。B_K^a=D_a K B_K。可观察矩 H_K=C_K* K B_K 和 H_K^a=C_K* K B_K^a 分别需要 ≤2h 和 ≤2h+1 词。令 η 最大词概率差，故 H、H^a 差的范数≤mη。以下所有范数为相应欧式/加权算子范数。
+
+F=B_P B_Q^+，B_Q^+ 为满行秩右伪逆，B_Q B_Q^+=I。利用 H_Q(I−B_Q^+ B_Q)=0，以及 C_P*P 的最小奇异值≥bs，得 ||B_P−F B_Q||≤mη/(bs)。右乘 B_Q^+ 给 ||C_P*P F−C_Q*Q||≤mη/b。将 H^a 差改写为 C_P*P(B_P^a−FB_Q^a)+(C_P*PF−C_Q*Q)B_Q^a，得 ||B_P^a−FB_Q^a||≤mη(1+√m/b)/(bs)。另一方面
+
+    (FD_aQ−D_aPF)B_Q=F B_Q^a−B_P^a + D_a P(B_P−FB_Q).
+
+右乘 B_Q^+ 得 ≤c1η，c1=m(2+√m/b)/(s b²)。和 over a 得 ||FQ−PF||≤k c1η，k 字母数。因为 [F,D_a]Q=(FD_aQ−D_aPF)+D_a(PF−FQ)，得 ||[F,D_a]||≤(k+1)c1η/s。选分离对角 D=Σt_aD_a、谱间隙 γ>0；在加权正交状态坐标内 Frobenius 范数 ||F_off||≤√n(Σ|t_a|)(k+1)c1η/(sγ)=c_offη。空词给 ||Fe−e||≤mη/(bs)。e 的第 i 坐标为 √pi_i，故 ||diag(F)−I||≤(m/(bs)+c_off)η/√pi_min。取 c2=c_off+(m/(bs)+c_off)/√pi_min。最后 P−Q=PF−FQ+P(I−F)+(F−I)Q，故 ||P−Q||≤(kc1+2c2)η=C_sη。不要求 F 可逆或 η 小；参数仅依固定标定、n,s。与 DB Q 比较有 ||P−P*||≤2||P−Q||；加权 flux 矩由 sqrt(pi) 两侧乘法获得，固定范数等价。这里 L=2h+1 比 PSD 精确上界 2h−1 多两个字母。短窗紧性可给固定非零 flux 下正分离（连续性、紧类、01 的对角分离），但不能给同一 Lipschitz 常数或最优线性指数。E01 的分离正确。
+
+## 速率与混叠
+
+固定最大出率 R，G=R(S−I)（R>0，R=0 平凡），S 为共同平稳行随机矩。Jensen/平稳性给 L² 收缩，故 ||G||≤2R。K=exp(tau G) 有 ||K⁻¹||≤exp(2tau R)，得 s≥exp(−2tau R)。无须可逆生成元。可逆生成元采样则 SPD。并非所有 SPD stochastic 矩有 Markov 对数，也不需要该逆命题。
+
+精确三态循环生成元：均匀 pi，顺/逆率 a,b>0，a−b=4π/(√3 tau)，中心化特征值 −3(a+b)/2 ± i√3(a−b)/2。采样相位 ±2π，K=J+exp(−3(a+b)tau/2)(I−J)，等于两向率 (a+b)/2 的 DB 生成元采样。G 非 DB、flux 非零、有限 R≥a+b；对任何固定 E 所有词律相同。三态循环可由 Fourier 模式直接对角化（常数与原始三次单位根）。因此仅出率有界不能给生成元 flux 的观测 KL 下界；不是近奇异序列。
+
+若 tau R<π，则 Gershgorin 圆盘中心 −tau q_i，半径 tau q_i≤tau R；全部特征值虚部严格处在主值 log 条带。exp 的谱映射与解析复合 log(exp Z)=Z 在该条带成立，Jordan 块由解析导数同样适用。于是 log K=tau G 唯一（指该速率类的 G，不是所有实矩对数），且 K 的谱在固定紧集合内避开 0 和非正实轴。可取固定包含谱集、在 slit plane 内的扇环边界轮廓，严格避开谱（角界 tau R、半径下界 exp(−2tau R)、上界 1）。连续 resolvent 在紧类×轮廓上有界，即使非正规也成立。Dunford 积分与 resolvent identity 给 ||G−G'||≤C_log ||K−K'||，其中常数包含 1/tau。rho=exp(2tau R)−1<1 时 log(I+X) 级数及 X^k−Y^k telescoping 得 C_log≤1/[tau(1−rho)]。故非混叠区长词同样控制 G；不声称 tau R<π 必要，也不外推不同采样合约。
+
+## KL 与平方律
+
+零假设 Q 的 Dobrushin 系数≤a0<1。扩展状态 (hidden,letter) 转移 Q_ij E_jb，同 Dobrushin（求和字母概率为 1）。固定词 w 长 l≤L，S_T 为其在 T 个观测中滑窗次数，N=T−l+1。对两种当前扩展状态、固定相同过去，未来 maximal coupling 每一步失配概率≤a0^j；改变一个坐标至多改变 l 个计数。用 Hamming 距离逐坐标 telescoping，Doob 条件期望范围≤l/(1−a0)，包括第一个坐标。Hoeffding 条件引理相乘得 log E_Q exp(λ(S_T−E_Q S_T))≤λ² T l²/[8(1−a0)²]。S_T 是可观察统计，可在观测边缘的 KL 变分式中使用；平稳性给两期望差 N(p_P(w)−p_Q(w))，优化实 λ 得
+
+    KL(P^T||Q^T) ≥ 2N²η²(1−a0)²/(T l²).
+
+取最大差词并用 L，liminf KL/T≥2(1−a0)² ||P−Q||²/(L² C_s²)；E01 文中的 1/2 系数是保守弱界（对应半 skew），不是错误。Q DB 时得到 ≥(1−a0)²||P−P*||²/(2 L² C_s²)。非混叠区以 C_s C_log 替换适当常数，G 对称 null 同理。无 uniform mixing 不可由仅有速率上限直接得到这个速率常数（可约或近可约 G 存在）；仍可对一个有限词用 Pinsker/数据处理下界，未证明混合条件是所有下界逻辑必要条件。
+
+若备择也具相同统一混合界，频率向量各坐标均可用相同浓缩；T≥2L 可使 N≥T/2；union bound 得 T=O(η_min⁻² log(m_L/error))（固定 L,a0）判别经验词向量至零假设集合的 sup 距离。长词逆界给采样 skew-separated composite 的阈值 ε^{-2} 上界，非混叠给生成元 skew 同型上界。下界须有内部可逆 G0=c(J−I), c>0，及共同正 pi 的小 skew 生成元扰动 G0+εR0（R0 在中心化平面非零 skew）。只要 base 严格处于速率、混合约束内，扰动保持正 offdiag 和条件；R0 与 J commute，Kε=e^{−c tau}exp(tau εR0) 在中心平面，故 sampled skew Θ(ε)。正 K0 平稳隐藏路径 KL 由逐步 KL 和 Taylor 上界 O(T ε²)，边缘观测 KL 不大于隐藏路径，Pinsker 迫使 T=Ω(ε^{-2})（固定错误概率，例如两侧≤1/3）。这只对含相应局部方向的固定类匹配，并非任意形状类的 minimax 下界；也不是 D02 速率发散/奇异值趋零时的固定简单对高次指数。
+
+裁定：定量、混叠、非混叠、KL 和平方律在所列契约内 accept。未建立最短窗口线性定量界、b_s 最优依赖、无混合的统一 KL 率、任意 rate class 生成元可辨识或一般物理耗散。优先权及实证适用性未裁定。

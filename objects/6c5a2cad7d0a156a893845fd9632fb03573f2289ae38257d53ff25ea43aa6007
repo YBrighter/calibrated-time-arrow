@@ -1,0 +1,33 @@
+{
+  "body": {
+    "evidence": [
+      "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+      "ni:///sha-256;6CGrXkJadFq9xJks_XIsB72ihX5TvksPkUhpd027ksY",
+      "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY"
+    ],
+    "object": "ni:///sha-256;y8OkWHWz916MBawbAxtaGknQhm7AcsOeiV0Nqauj0dY",
+    "predicate": "supplements",
+    "scope": "General upper equals D02 sharp existential lower; includes real CTMC compare not reversal",
+    "subject": "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI"
+  },
+  "kind": "relation",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;8chwtkg4saDY9WkQ40UhJDc-GXtIQKujTFRAe50RkTI",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;y8OkWHWz916MBawbAxtaGknQhm7AcsOeiV0Nqauj0dY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;6CGrXkJadFq9xJks_XIsB72ihX5TvksPkUhpd027ksY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY",
+      "kind": "record"
+    }
+  ]
+}

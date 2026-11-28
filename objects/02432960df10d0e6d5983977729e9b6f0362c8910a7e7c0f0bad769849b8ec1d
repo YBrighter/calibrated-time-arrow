@@ -1,0 +1,19 @@
+calibrated binary n= 3 rank= 2 first= (4, 4) witness= (0, 0, 1, 0) gap scaling exact
+calibrated binary n= 4 rank= 2 first= (6, 6) witness= (0, 0, 0, 1, 0, 0) gap scaling exact
+calibrated binary n= 5 rank= 2 first= (8, 8) witness= (0, 0, 0, 0, 1, 0, 0, 0) gap scaling exact
+calibrated binary n= 6 rank= 2 first= (10, 10) witness= (0, 0, 0, 0, 0, 1, 0, 0, 0, 0) gap scaling exact
+calibrated binary n= 7 rank= 2 first= (12, 12) witness= (0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0) gap scaling exact
+embedded n,r= 4 3 first= (4, 4)
+embedded n,r= 5 3 first= (6, 6)
+embedded n,r= 5 4 first= (4, 4)
+embedded n,r= 6 3 first= (8, 8)
+embedded n,r= 6 4 first= (6, 6)
+embedded n,r= 6 5 first= (4, 4)
+full rank n=3..6 PASS; exact calibrated word checks count= 39540
+B03 rational mode audit n= 3 both null sizes, two delta points PASS
+B03 rational mode audit n= 4 both null sizes, two delta points PASS
+B03 rational mode audit n= 5 both null sizes, two delta points PASS
+B03 rational mode audit n= 6 both null sizes, two delta points PASS
+singular counterexample: rank2, exact inductive iid identity PASS
+duplicate rows: exact similarity, positive invertible and minimal dimension3 PASS
+PSD comparator: first pair=3, first reversal=4 PASS

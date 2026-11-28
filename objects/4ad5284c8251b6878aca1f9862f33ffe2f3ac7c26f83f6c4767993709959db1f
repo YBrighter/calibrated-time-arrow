@@ -1,0 +1,51 @@
+{
+  "body": {
+    "dimension": "mathematical correctness: long-window inverse",
+    "evidence": [
+      "ni:///sha-256;C_ikRAR_sj4caqSzcFmE7qGphlz60_X8t6z9NXxUM54",
+      "ni:///sha-256;xOb5MtvTt3jJdVgE67-U00fIUIAj00uL-hbFslaRDVQ"
+    ],
+    "examined": [
+      "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo"
+    ],
+    "independence": {
+      "independent": true,
+      "limits": "nonblind, same controller/project and possible model family; no host-attested independence or cross-model certification",
+      "scope": "self-reported new visible Chat with no authorized predecessor original-author reply; independently rederived proof and new exact calculations; explicitly separate same-method replay"
+    },
+    "method": "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+    "outcome": "accept",
+    "reporter": {
+      "attribution": "P10-Z01 / GPT-6.2 self-report",
+      "basis": "independent proof reconstruction, finite exact computations, bounded source audit"
+    },
+    "runtime": {
+      "python": "3.13.5",
+      "scope": "analytic proof + finite checks; same-method author replay separately recorded",
+      "sympy": "1.14.0"
+    },
+    "scope": "Word length ≤2h+1, fixed E/pi and common singular floor s; finite uniform b_s and inverse Lipschitz; no claim at 2h-1",
+    "session": "P10-Z01 visible current Chat; host ID unavailable",
+    "target": "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo"
+  },
+  "kind": "review",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;9SJm6sdjeBKdmdYolr-lRn_TpuYwErewVbQo9T7ikSo",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;C_ikRAR_sj4caqSzcFmE7qGphlz60_X8t6z9NXxUM54",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;xOb5MtvTt3jJdVgE67-U00fIUIAj00uL-hbFslaRDVQ",
+      "kind": "record"
+    }
+  ]
+}

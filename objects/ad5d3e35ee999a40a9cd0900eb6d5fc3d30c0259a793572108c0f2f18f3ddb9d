@@ -1,0 +1,100 @@
+# Exact comparison horizon with a positive-semidefinite reversible comparator
+
+P10-E01, new mathematical candidate (not yet independently reviewed or formally verified). This proof is not restricted to a terminal-plane construction. It contains two branches: the simpler positive-definite case (also sufficient for sampled CTMC) and the singular PSD case, including an oblique-compression resolvent argument.
+
+## Statement and observation contract
+
+Let n>=3, let E be a fixed finite-alphabet strictly positive row-stochastic emission matrix with pairwise different rows, rank 2<=r<n, and let pi>0 be a common stationary distribution. All operators are real on H=L²(pi), with adjoint *, normalized constant vector 1. Let P be row-stochastic, stationary, nonsingular and non-self-adjoint, and Q be row-stochastic, stationary, self-adjoint and PSD (possibly singular). Emissions are conditionally independent given the hidden path, at a fixed discrete observation interval. Put d=n-r, h=d+1, ell=2h. Then there exists a word of length at most 2h-1 on which P and Q differ. This is a **comparison** bound, not the reversal-witness bound for P alone. The worst case over calibrated sensors of rank r and common pi is sharp by D02's all-rank sampled CTMC construction, independently reconstructed in 02; the lower applies to every fixed distinct rank-two sensor/pi, and every fixed codimension-one sensor/pi, but for intermediate ranks only existential sensors are established. No universal sharpness claim for every fixed intermediate-rank E. When r=n length two determines K; no claim for duplicate rows or singular P. For genuine reversible continuous-time null G_Q=G_Q*, Q=exp(tau G_Q) is SPD, regardless of reducibility; any real CTMC P=exp(tau G_P) is nonsingular. Require sampled P != P* (generator irreversibility need not imply this: see 03).
+
+## 1. Truncated word relations and maximal growth
+
+Write D_a=diag(E_:a), sum D_a=I. Define f^K_empty=1 and f^K_{aw}=D_a K f^K_w, so p_K(w)=<1,f^K_w>. Denote U^K_j=span{f^K_w: |w|<=j}. These are nested, U_1=col E of dimension r, and U_{j+1}=span_a D_a K U_j (empty vector is in that span). For invertible K, if U_{j+1}=U_j, this space is invariant under every D_a K, their sum K and K^{-1} (finite dimension). Hence invariant under D_a, and contains 1. Choose a real linear combination D of D_a with pairwise distinct diagonal entries (avoid finitely many proper hyperplanes because E rows distinct). Its powers on 1 span H by Vandermonde; thus plateau only at dimension n. It follows U_h^P=U_h^{P*}=H.
+
+The key exact word identities are
+
+ p_K(rev(u)v)=<f^{K*}_u,K f^K_v>,
+ p_K(rev(u) a v)=<K* f^{K*}_u,D_a K f^K_v>.
+
+They also hold when one or both words are empty, using stationarity. Suppose all word probabilities through 2h-1 agree. For a linear combination of words of length <=h-1, a relation sum c_w Q^{1/2} f^Q_w=0 implies sum c_w f^P_w=0: pair with every f^{P*}_v, |v|<=h, using first identity and P invertible. Conversely, if sum c_w f^P_w=0, pairing with the same coefficients on the left gives ||sum c_w Q^{1/2} f^Q_w||²=0 by PSD. Similarly for P*. Thus at each j<=h-1 the three systems f^P, f^{P*}, Q^{1/2}f^Q have exactly the same linear relations. This defines two linear maps F,G on U^Q_{h-1}, sending f^Q_w to f^P_w and f^{P*}_w, respectively, with common kernel U^Q_{h-1} intersect ker Q; restrictions to each U^Q_j have the same kernel rule. In particular F=G=I on U_1, Q is injective there. Each map preserves <1, .> on its domain by word equality. For j<h-1 and x in U^Q_j,
+
+ F Q x=P F x,    F D_a Q x=D_a P F x,
+ G Q x=P* G x,   G D_a Q x=D_a P* G x.                 (1)
+
+If dim U^P_{h-1}=n, Q has rank n and all three U_{h-1}=H. Repeat the relation argument for words of length <=h, pairing now against full left U_{h-1}, and extend F to them consistently. Equation (1) then holds on all H: FQ=PF and F D_a Q=D_a P F, hence F commutes with D_a as Q invertible. Joint diagonal algebra separates coordinates, so F diagonal in state coordinates; F1=1 makes F=I and P=Q. Contradiction. (No need to infer equivalence merely from a rank count.)
+
+Otherwise dim U^P_{h-1}=n-1. Growth is then exactly one per level j>=1 through h-1 for P,P*, and dim Q^{1/2} U^Q_j=r+j-1. Consequently rank Q>=n-1; if Q singular its kernel is exactly one-dimensional. This leaves two cases.
+
+## 2. No kernel encounter: positive-definite case and an additional PSD subclass
+
+If ker Q intersect U^Q_{h-1}=0, U^Q_j grows by exactly one. Suppose F=I on U^Q_j for some 1<=j<h-1. Then rank(F-I)|_{U^Q_{j+1}}<=1. For any x in U^Q_j, let y=P x-Q x. Equation (1) says y=(F-I)Qx and D_a y=(F-I)D_a Qx. If y!=0 all D_a y lie on its one-dimensional line. Then y is a joint eigenvector of D_a, hence supported on a single coordinate. But y is centered since P,Q share pi, impossible. Thus y=0 for every x and F fixes the spanning vectors D_a Qx, proving F=I on U^Q_{j+1}. Repeat for G. At h-1, all three word spaces coincide in a common hyperplane U containing 1. H equality up to 2h-2 implies compression P|_U equals Q|_U; it is symmetric positive definite because Q PSD and injective on U. Central-symbol equality through 2h-1 gives equality of the U block of P D_a P and Q D_a Q; sum over a gives equality of the U block of P² and Q². See 02 for independent derivation of the final codimension-one algebra, reproduced here for arbitrary hyperplane U:
+
+ Write P=[[C,b],[d*,e]], Q=[[C,s],[s*,t]] relative to U and unit z in U^perp. Then bd*=ss*. Let w_a=proj_U D_a z, v_a=Cw_a. Some w_a!=0: otherwise z a joint eigenvector but centered. Central equality after cancellation gives (b-s)v_a*+v_a(d-s)*=0. If s=0, b=0 or d=0 from outer product equality, then both vanish using v_a!=0. If s!=0, b=lambda s,d=lambda^{-1}s, lambda real nonzero. If lambda!=1 then projection orthogonal to s forces v_a parallel to s; equation reduces to lambda+lambda^{-1}-2=0, impossible. Thus b=d=s. P=P*, contradiction.
+
+This already solves all nonsingular PSD comparators, and in particular all reversible CTMC comparators, with no restriction on E beyond calibration, rank and row separation.
+
+## 3. Singular kernel encounter: forward and reverse maps still agree
+
+Suppose rank Q=n-1 and ker Q=span{z} intersects U^Q_{h-1}. Choose unit z; Qz=0 and <1,z>=0. There is a first level j=k+1 with z in U^Q_j. Since Q injective on U_1, k>=1. Prior to this encounter the no-kernel induction gives F=G=I on U^Q_k=:V. At the encounter U^Q_{k+1} has dimension dim V+2, while effective rank grows by one. Fz=Gz=0.
+
+For each x in V set q=Qx, y=Px-q, y'=P*x-q. From H equality on words <=k on both sides, y,y' are orthogonal to V. Also q perpendicular z. Equation (1) gives (F-I)D_a q=D_a y, (G-I)D_a q=D_a y'. Both F-I and G-I have rank at most two on U^Q_{k+1}. If all y=0, F-I vanishes on a spanning set, contradicting Fz=0. Fix any x with y!=0. The span of D_a y has dimension at least two, by the same centered-joint-eigenvector argument. Hence it is precisely im(F-I), of dimension two, containing -z, and ker(F-I)=V on U^Q_{k+1}. There is g in the column span of E such that D_g y=-z. As (F-I)D_g q=(F-I)z=-z, z=w+D_g q for w in V. Applying G-I gives D_g y'=-z too. Now
+
+ <y,z>=<y,w>+<D_g y,q>=-<z,q>=0,
+
+ and likewise y' perpendicular z. Both y,y' nonzero. The images of F-I and G-I are respectively span(y,z) and span(y',z), so for each a there are scalars alpha_a,beta_a,alpha'_a,beta'_a with
+
+ D_a y=alpha_a y+beta_a z,   D_a y'=alpha'_a y'+beta'_a z.
+
+On the support of z, both y_i and y'_i equal -z_i/g_i, necessarily nonzero. Their restrictions to this support are linearly independent of z restricted there: proportionality would contradict <y,z>=0 and nonzero restriction. Therefore comparison of the above equations on that support implies alpha_a=alpha'_a and beta_a=beta'_a for every a. Outside the support, a nonzero coordinate of either y or y' must have E row exactly (alpha_a)_a. Row separation permits at most one such coordinate. Since y-y' is centered and vanishes on the support, it must vanish everywhere. If instead y=0 for a given x, then D_a q in ker(F-I)=V for all a (the rank-two kernel was established using at least one nonzero y), so D_a y'=0, hence y'=0. Thus y=y' for every x in V and F=G on the whole U^Q_{k+1} by spanning.
+
+After the encounter z remains in every U^Q_j, so each subsequent growth is exactly one. If F=G on U^Q_j, rank(F-G) on U^Q_{j+1}<=1; for any x in U^Q_j, y=(P-P*)F x=(F-G)Qx and D_a y=(F-G)D_a Qx. Again nonzero y would be a centered common eigenvector. Hence F=G on U^Q_{j+1}. This proves F=G on U^Q_{h-1}=H, because dim effective space n-1 and it contains the null line. Importantly F need not be identity in this case; treating it as identity is unjustified.
+
+## 4. Singular endgame: the oblique-compression obstruction
+
+Let F now denote the common map H -> U:=U^P_{h-1}=U^{P*}_{h-1}, surjective onto a hyperplane. It fixes 1 and preserves the mean, so F^*1=1 (adjoint between U and H). Let C be the U-compression of P. First word identity and F=G yield Q=F^* C F. By surjectivity, Q symmetric implies C symmetric; for nonzero x=Fv, <x,Cx>=<v,Qv>>0 since ker F=ker Q, proving C SPD. Central word equality yields
+
+ F^* P D_a P F=Q D_a Q
+
+ (where F is also naturally viewed as mapping into H). Define maps A=P*|_U C^{-1}, B=P|_U C^{-1} from U to H. Surjectivity of F and substitution of Q=F^*CF give
+
+ A^* D_a B= F D_a F^*.                                (2)
+
+In H=U direct sum span(z_P), unit z_P centered, write P=[[C,b],[d*,e]]; A=incl_U+z_P b'^*, B=incl_U+z_P d'^*, with b'=C^{-1}b,d'=C^{-1}d. They are centered, since C1=1 and P/P* preserve constants. Sum (2) over a:
+
+ A^*B=I+b'd'^*=F F^*=:J_0>0.                          (3)
+
+If b'=d', P=P*, done. Else symmetry implies b'=beta u,d'=delta u for a centered unit u in U and real beta!=delta (allows one zero). Symmetry of (2) then implies proj_U D_a z_P parallel to u for every a (the skew part is the exterior product of d'-b' and this projection). Choose separating D in the real span of D_a; self-adjoint diagonal D has cyclic vector 1. On W0=U intersect u^perp, u, z_P its blocks are
+
+ D = [[D0,w,0],[w*,a,c],[0,c,t]].
+
+Here W0 contains 1, and w cannot be zero (then W0 invariant, contrary to cyclicity). Let g=1+beta delta>0 by (3); J_0=I+(g-1)uu*. Normalize A0=A J_0^{-1/2}, B0=B J_0^{-1/2}, W=F^* J_0^{-1/2}. Then A0^* B0=I, W^*W=I, W1=1, A0 1=B0 1=1. In particular
+
+ M=A0^* D B0=W^* D W
+
+ is symmetric; its W0,u off-diagonal is w/sqrt(g), and m=<u,Mu>. A0 u=(u+beta z_P)/sqrt(g), B0 u=(u+delta z_P)/sqrt(g); both maps are identity on W0. Complete B0 and A0 to biorthogonal bases with right r0=(-beta u+z_P)/sqrt(g) and left l0=(-delta u+z_P)/sqrt(g), respectively. Then A0^*r0=B0^*l0=0, <l0,r0>=1. In this basis D is similar to
+
+ D'=[[M,b0],[c0*,t0]],  b0=A0^* D r0, c0=B0^* D l0.
+
+In an orthonormal basis extending W it is represented by D''=[[M,s0],[s0*,t0']], with same M. The lower scalars coincide by trace. Both representations have the same characteristic polynomial; their root-coordinate vector (1 in U, 0) corresponds to physical 1 on both right and left, since all the added vectors are centered and the embeddings and their adjoints fix the root. Thus their scalar resolvents at the root coincide. For R(lambda)=(lambda I-M)^{-1}, the two Schur denominators agree as rational functions by the determinant identity, and block inversion of the scalar resolvent gives
+
+ [<1,R b0>][<1,R c0>] = [<1,R s0>]^2.                (4)
+
+All entries real rational in lambda. No division at an eigenvalue is needed; identities are on the resolvent set and then rationally extended.
+
+The W0 components of b0,c0 are respectively -beta w/sqrt(g), -delta w/sqrt(g). Consequently
+
+ b0=-beta(M-m I)u+b_u u,    c0=-delta(M-m I)u+c_u u,
+
+ where b_u,c_u are their u components. Since <1,u>=0, let f(lambda)=<1,R(lambda)u>. Equation (4) says
+
+ [b_u+beta m-beta lambda][c_u+delta m-delta lambda] f(lambda)^2
+      = <1,R(lambda)s0>².                             (5)
+
+The right side is not identically zero: otherwise by Schur inversion of D'', the last component of (lambda-D'')^{-1}(1,0) is identically zero, contradicting cyclicity of 1 for D (expand at infinity). Thus f and both affine polynomials are nonzero. A nonzero product of two real affine polynomials is a square of a real rational function only if both constant or both degree one with the same root and positive proportionality (factor multiplicities over R, then nonnegative sign on real nonsingular points). Because beta!=delta, the both-constant case is impossible; exactly one constant gives odd degree and is impossible. Hence b0=kappa c0 with kappa>0 (the affine coefficients determine the vector in span{u,Mu}), and beta,delta are both nonzero.
+
+Scale the last right basis vector r0 by kappa^{-1/2}; corresponding inverse left vector scales reciprocally. The resulting full matrix of D is symmetric, with offdiagonal blocks equal transposes. Let S be this (possibly initially nonorthogonal) basis map and D_s=S^{-1}DS symmetric. Since D and D_s are self-adjoint, S^*S commutes with D_s. Moreover S(1,0)=1 and S^*1=(1,0), so S^*S fixes the root. Cyclicity of the root for D_s implies S^*S=I. In particular B0 is an isometry. Its u column norm gives (1+delta²)/g=1, i.e. delta²=beta delta, thus beta=delta because delta!=0. Contradiction. Therefore P self-adjoint also in the singular-kernel case.
+
+This completes the general PSD upper bound. The singular case is a new proof candidate, distinct from the simpler SPD proof: no assertion that an arbitrary rank-deficient Q can be replaced by a full-rank one without changing matched words. No assumption of one-dimensional *initial* centered sensor span: the kernel encounter argument handles each x separately and uses rank two of the map difference, not rank two of E.
+
+## 5. Classification and limits
+
+For r<n, the general comparison bound with an arbitrary invertible reversible (possibly indefinite) Q is ell, since output-reversal length <=ell for distinct emissions and invertible P, and C02's indefinite matching family attains it. For PSD Q, upper ell-1 proved here, sharp over rank-r sensor class by independently checked D02 family. Reversible sampled CTMC Q is SPD, so the same exact worst horizon; P can be any nonsingular non-DB sampled transition. P alone may still have first reversal witness ell even when both P,Q embed in CTMC. A non-DB generator may sample to a DB matrix (03). The theorem is about fixed-interval observations, not arbitrary time schedules, continuous monitoring, generator identification at all rates, thermodynamic entropy, or universal sharpness for each fixed intermediate-rank sensor. All new proofs remain candidates for independent scientific verification and priority investigation.

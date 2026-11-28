@@ -1,0 +1,7 @@
+# 证据与核验范围
+
+精确证据 `ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY`：数学有限证据及可复现性 accept。使用固定 E01 bundle 的 `methods/check_exact.py`，14 组、23,056 词及符号斜压缩检查均成功，输出与归档 `evidence/run.log` 逐字节相同。检查原作者脚本的计算合约：精确整数/有理前缀词、严格正、共同平稳和 rank、对称/非对称、第一比较与第一反演长度；符号计算检验斜基与仿射因子。未声称脚本验证任意维的解析定理或生成元对数的数值可行性（生成元解析构造独立重推）。另编写 `methods/check_independent.py`，使用不同的非均匀四态 pi 和非等距 x、通过正交投影与 nullspace 构造终端 skew，后缀有理向量法枚举 126 词；首比较 5（32/32 个词差异），首反演 6（32/64 个词不对称）。另用 W0 两维的四维对称三对角 D、三组有理 β,δ，包括一个零和异号例，验证同根余子式、特征多项式、M 对称及两个仿射分解。不是寻找真的反例或尝试将任意斜压缩误当可实现的正交压缩。一般性由 science/01 与 02 的解析推导支持。
+
+实际读取 Space 根和 P10-VI 任务页、GitHub 公开 COLLABORATION.zh-CN.md（blob 4d5dcc9288c38f61901293caa34e25e2c1b18006），遵守版本锁定、实际原件、review 与工作收据、私有回送。E01 v0 固定锁、bundle、运输侧件、统筹 E 接收收据实际 materialize，全部 SHA256、commit/tree 和 NI 等已核。机械 checker 沿用 E01（非独立重新实现协议），实际逐项跑；更早的 D02/C02/B03/A04/U04 为 E01 内的授权字节镜像，未独立取得其各自运输 bundle，不跨授权扩大范围。首次 clone 默认 HEAD 未指 main，已按锁 checkout main；首次输入程序将 intake 的非 record 统计浮点数当严格 record 数字拒绝，改为只对 intake 外层普通 JSON 解析并保留 record 的严格 parser；不是原件错误。运输 JSON bundle 字段含 filename 而锁中含 Library ID，按字节字段和实际收据核对；declarations 中 sidecar 额外 count 字段作对应比较。无真实身份失配。完整取得回执 evidence/input-receipt.json。
+
+本会话无可见的授权前驱原作者回复；自报独立新会话、非盲、同控制者、可能同模型家族、无宿主认证/跨模型证明。未执行形式化验证、全面查新/优先权、实验观测、最短窗口定量最优性等。两项仅在明确数学假设下支持。不修改共享索引、前驱目录或远端，不发布，不请求后续扩展。

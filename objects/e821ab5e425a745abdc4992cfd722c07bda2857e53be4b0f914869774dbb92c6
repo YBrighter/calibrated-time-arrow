@@ -1,0 +1,40 @@
+{
+  "body": {
+    "content": "ni:///sha-256;73H1cnk0gxGGvO8tMintAZw3ljs3DfnUP_2wnOQUZiA",
+    "mediaType": "text/markdown",
+    "scope": "Exact D02 mathematical targets including simple-pair exponent and sharpness scopes; no formal proof or priority",
+    "source": {
+      "access": "available",
+      "locator": "science/02-D02-review.md"
+    },
+    "title": "Independent proof of D02 CTMC lower and codimension-one PSD horizon"
+  },
+  "kind": "asset",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;73H1cnk0gxGGvO8tMintAZw3ljs3DfnUP_2wnOQUZiA",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;y8OkWHWz916MBawbAxtaGknQhm7AcsOeiV0Nqauj0dY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;xQ6rWHcj5nyoOtQSiZAmq4LNXKdkMh9AghNsyd2fOHo",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;MBLe7FMSLrVKoPt5OOUtzzxXcMioojijmFL8fM24sCM",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;9FZLW4KwqzQ9zPIflgp96i8omMyavRZ0JYkFQmviTKA",
+      "kind": "bytes"
+    }
+  ]
+}

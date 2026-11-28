@@ -1,0 +1,51 @@
+{
+  "body": {
+    "dimension": "evidence reproducibility and scope",
+    "evidence": [
+      "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE",
+      "ni:///sha-256;g-VDYR0MFyg59t4w9nmE5e5TRQ04XmrLm20k6pie1yk"
+    ],
+    "examined": [
+      "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY"
+    ],
+    "independence": {
+      "independent": true,
+      "limits": "nonblind, same controller/project and possible model family; no host-attested independence or cross-model certification",
+      "scope": "self-reported new visible Chat with no authorized predecessor original-author reply; independently rederived proof and new exact calculations; explicitly separate same-method replay"
+    },
+    "method": "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+    "outcome": "accept",
+    "reporter": {
+      "attribution": "P10-Z01 / GPT-6.2 self-report",
+      "basis": "independent proof reconstruction, finite exact computations, bounded source audit"
+    },
+    "runtime": {
+      "python": "3.13.5",
+      "scope": "analytic proof + finite checks; same-method author replay separately recorded",
+      "sympy": "1.14.0"
+    },
+    "scope": "Author program 14 cases 23056 words byte-identical log, symbolic identities; separate 126 word and three four-dimensional exact checks; not a machine proof",
+    "session": "P10-Z01 visible current Chat; host ID unavailable",
+    "target": "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY"
+  },
+  "kind": "review",
+  "profile": "ans-p1/0.1.1",
+  "requires": [
+    {
+      "id": "ni:///sha-256;pndCO2g-zibTGtRaN8MjuYPFZmg2rNu0vS0L7IS8onY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;6RHw1SJaaVZVxK7_cTugR9IdPrQJ9cWX5OL-2hhWqYQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;LOiSO8iLu4Ga3RgPEKlZlqcazxl-0bNLtAuT5XsgkCE",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;g-VDYR0MFyg59t4w9nmE5e5TRQ04XmrLm20k6pie1yk",
+      "kind": "record"
+    }
+  ]
+}
