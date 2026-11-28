@@ -1,0 +1,41 @@
+> Historical LF02 coverage before the CTMC continuation; superseded where specified in [CLAIMS.md](CLAIMS.md).
+
+# Claims and coverage / 原命题映射
+
+## Exact semantics
+
+Source: `paper/MANUSCRIPT.md`, commit/tree/NI in `source-lock.json`. Part II only, no Part I upper bound or Part III reversal claim. All scalar types are real numbers (`ℝ`); all dimensions and lengths are arbitrary natural numbers. `Mode j = Fin (j+2)`; for general n,r the hidden state type is `Mode (n-r) ⊕ Fin (r-2)` and the alphabet type is `Bool ⊕ Fin (r-2)`. Cardinalities are explicitly proved to be n and r. In particular no finite-dimension enumeration or sampled numerical testing is used.
+
+`wordVec K E [] = 1`, `wordVec K E (a::w) = diagonal (E a) *ᵥ (K *ᵥ wordVec K E w)`; `law π K E w = π ⬝ᵥ wordVec K E w`. Here E is stored by observation column, not transposed relative to its scientific semantics: E a i is the probability of letter a at hidden state i. The extra terminal multiplication by K on 1 vanishes because row stochasticity is a conjunct of `ModelOK`. This is precisely the stationary HMM word law.
+
+`SensorOK E r`: each E a i strictly positive, sum over letters equals one at every state, `Function.Injective (fun i a => E a i)` (distinct state rows), dimension of real span of emission columns exactly r (matrix rank).
+
+`ModelOK π P Q`: each P i k and Q i k strictly positive, P1=Q1=1, πP=πQ=π, `IsUnit P` and `IsUnit Q` (matrix nonsingularity), diag(π)P ≠ Pᵀdiag(π), diag(π)Q = Qᵀdiag(π), and every nonzero real v has vᵀdiag(π)Qv>0 (weighted SPD). Positivity and normalization of π are independently quantified in the primary existence claims. Reversibility of Q means detailed balance; invertibility means matrix unit. No generator exponential is part of `ModelOK`.
+
+`SharpAt π P Q E L`: all lists w of length < L have equal laws, and some list w with length exactly L has unequal laws. For L=2(n-r)+1, this is the requested equality through 2(n-r) and difference at the following length. `List` enumerates arbitrary finite words, including the empty word.
+
+## Fully proved discrete claims
+
+| Part II statement / proof step | Lean declaration(s) | Scope |
+|---|---|---|
+| Distinct x_i and positive π give orthonormal polynomial frame | `powV_independent`, `gs_ne_zero`, `normV_orthonormal`, `normV_band`, `normV_neighbor`, `makeFrame` | General finite real state space of cardinality j+2. Vandermonde independence, weighted Gram–Schmidt recursion, tridiagonality, positive off-diagonal edge, B C=C B=I and B=Cᵀdiag π all checked. |
+| Terminal skew plane, stochastic lift, nonsingularity, reversible SPD null | `jumpM_isUnit`, `jumpM_nonsymmetric`, `jumpM_spd`, `stateP_stoch`, `stateP_stationary`, `stateP_eventually_positive`, `stateP_DB_iff`, `stateP_spd` | P=J+δ centered skew sample, Q=zero skew sample. Small δ>0 gives strictly positive entries. |
+| Short words / first different selected-position moment | `short_words`, `middle_gap_difference`, `first_binary_difference`, `frame_short_words`, `frame_first_word` | Splits words at center; banded support grows at most one per letter, and rotation is not reached too early. Exact signed moment difference `-(δ*b)^2 * (δ^(j-1) * ∏ c_t)^2`, i.e. −b²δ^(2j)∏c_t²; sum of two actual center letters, so one genuine binary word differs. |
+| Binary sharpness, any fixed calibration | `binary_sharpness` | j≥1, arbitrary positive normalized π, x in (0,1), x injective; actual model existence at L=2j+1. `Frame` is constructed, not assumed. |
+| Fixed rank-two sensor, any finite alphabet | `fixed_rank_two_discrete_sharpness` | Arbitrary fixed `SensorOK E 2`, arbitrary positive normalized π. A nonconstant column scaled by 1/2 yields injective binary x by equality of rank-two column spans; multilinearity transfers first witness in both directions. |
+| Rank padding | `padK_*`, `padPi_*`, `padE_*`, `pad_law_diff`, `padding_sharp` | Active block j+2 with s singleton states/letters. Uniform block mass α=1/(s+1) (active block total mass α, each singleton mass α); original active π arbitrary. Mixed words have zero active-block difference; all-active word difference equals α times base difference. |
+| Reset | `reset_positive`, `reset_stoch`, `reset_stationary`, `reset_unit`, `reset_DB_iff`, `reset_spd`, `reset_mixed_diff`, `reset_sharp` | Arbitrary finite alphabet/states and row-stochastic base. At the first distinguishing length L the difference scales by ε^(L−1). Reset used with ε=1/2 in general existence. |
+| Invertible positive output channel | `span_preserves_word_eq`, `channel_span`, `channel_sensorOK`, `channel_sharp` | For t∈(0,1), E'=(1−t)E+t/r, same column span, rank and row distinctness, positive. Multilinear word laws preserve equality and first difference. t=1/2 in existence. |
+| Final general same-rank existence | `padded_binary_sharpness`, **`all_rank_discrete_sharpness`** | All n≥3, 2≤r<n. Exactly n states, r letters, common positive π; all ModelOK, SensorOK and SharpAt conjuncts. No auxiliary construction assumptions. Existential sensor for intermediate ranks, not every fixed sensor. |
+
+The final all-rank theorem constructs the active state π uniformly and x_i=(i+1)/(j+3), j=n-r; uses b=1, a sufficiently small real δ (selected by finite positivity), s=r−2 singleton blocks, then reset and positive output channel. No arbitrary fixed π claim is made for padded all-rank theorem. The paper's fixed codimension-one sensor theorem is not separately proved here, though its rank class is covered existentially. We do not claim the distinct reversal-witness lower bound.
+
+## CTMC: checked algebra, not completed exponential embedding
+
+`modeCenter = I-e_0e_0ᵀ`, `modeRot` the terminal skew unit matrix, `modePlane` the diagonal projector onto modes j,j+1. `stateG F a c θ` conjugates the mode sum into physical state coordinates. `stateG_decomp` identifies `a(I-J)+C(cΠ+θR)B`. `modeRot_sq`, `modePlane_sq`, `modePlane_rot`, `modeRot_plane` check R²=−Π, Π²=Π and both products equal R. `stateG_rows_zero`, `stateG_stationary` prove the row and stationary equations for every real a,c,θ. `generator_eventually_positive` proves for every frame and c,θ there exists a negative bound such that all a below it yield strictly positive off-diagonals for P candidate, valid generator conditions for both P and Q candidates (Q uses c=θ=0). The frame exists by `makeFrame` for every admissible binary calibration. `GeneratorOK` is exactly nonnegative off-diagonal entries, G1=0 and πG=0. `pad_generator` checks block diagonal generator with zero singleton generator; `reset_generator` checks positivity, row sums and stationarity after adding a(I−J) for any negative a; `stationary_generator_reset_commute` proves both GJ=JG=0 and commutation with I−J. These are independent generator facts, not proof of a sampled CTMC witness.
+
+Not proved: analytic substitution a=log δ, c=1/2 log(1+b²), θ=atan b, exact matrix exponentials exp(G_P)=P and exp(G_Q)=Q, or exponentiation of padded/reset generator to the exact padded/reset transitions. In particular the same actual δ picked in the discrete theorem has not been certified to yield exponential sampling. MatrixExponential import failed from the restored cache and header closure had 264 absent modules; the real exp/log/arctan modules also lacked cached artifacts. In accordance with task's bounded-cache instruction no large analytic closure was built. No assumed exponential, determinant or eigenvalue substitute is included in the main theorem. For CTMC closure, a subsequent task must prove the scalar identities and exponential decomposition via commuting projectors/rotation, conjugation, block diagonal and commuting reset; those are not current formal achievements.
+
+## Compilation and trusted base
+
+Full final source compiled to a real `.olean` by `lake env lean --trust=0 --root=... -o ... Sharpness.lean`, exit 0. The original LF02 run recorded exact primary statements, 25 `#print axioms` results, time and version. The later continuation has its own current evidence files. Audit lists only `[propext, Classical.choice, Quot.sound]`. This is not a proof of soundness of Lean/Mathlib itself or a replication of the entire scientific paper. No unproved placeholder/custom axiom/native_decide in delivered Lean source.

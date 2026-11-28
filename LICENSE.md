@@ -10,3 +10,7 @@ Attribute AI-Native Science contributors, preserve relevant role credits (U04, A
 The exact original candidate and review bytes retain their historical wording. The public availability map identifies the public selection and retained historical records; private administrative materials are not distributed.
 
 项目有权授权的原创科研文本、文档、记录与本地生成证据采用 CC BY 4.0；项目自编程序采用 MIT。署名 AI-Native Science contributors，保留对应贡献角色及来源，YBrighter 维护。第三方作品和另行保管的材料不重新授权。
+
+## Lean supplement / Lean 补充
+
+The above license and attribution terms also apply to the project-authored supplementary Lean source, documentation and generated evidence. Additional contribution roles: LF01, LF02-B. The pinned Mathlib and Lean dependencies retain their own licenses.

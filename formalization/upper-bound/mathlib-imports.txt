@@ -1,0 +1,12 @@
+Mathlib.Data.Real.Sqrt
+Mathlib.LinearAlgebra.FiniteDimensional.Basic
+Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
+Mathlib.LinearAlgebra.Isomorphisms
+Mathlib.LinearAlgebra.Dimension.Constructions
+Mathlib.LinearAlgebra.Pi
+Mathlib.Data.Real.Basic
+Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+Mathlib.Algebra.Polynomial.Roots
+Mathlib.Tactic.Ring
+Mathlib.Tactic.Linarith
+Mathlib.Tactic.FieldSimp

@@ -1,0 +1,91 @@
+{
+  "schema": "ans-formalization-supplement/1",
+  "repository": "YBrighter/calibrated-time-arrow",
+  "base_commit": "75edf01e2b9bab876c3244f02c223d99706a1dca",
+  "base_tree": "a8175ddbd11537ee8a90e7b00fa0bb1228a6dcab",
+  "paper": "paper/MANUSCRIPT.md",
+  "paper_record_ni": "ni:///sha-256;U41saiLKmnco9lWwS5cxOM6x3TWNsy2tjFJeKvc7SgI",
+  "paper_content_ni": "ni:///sha-256;MfxSadpkjXZmswBfmvAYEzDkbZo2_CJfrsgA32SZcz0",
+  "projects": [
+    {
+      "task": "LF01",
+      "source_commit": "75edf01e2b9bab876c3244f02c223d99706a1dca",
+      "paper": "paper/MANUSCRIPT.md",
+      "paper_sha256": "31fc5269da648d7666b3005f9af0181330e46d9a36fc225faec800df6499733d",
+      "paper_content_ni": "ni:///sha-256;MfxSadpkjXZmswBfmvAYEzDkbZo2_CJfrsgA32SZcz0",
+      "paper_record_ni": "ni:///sha-256;U41saiLKmnco9lWwS5cxOM6x3TWNsy2tjFJeKvc7SgI",
+      "lean_toolchain": "leanprover/lean4:v4.19.0",
+      "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+      "scope": "Part I: general finite-word comparison upper bound, including singular PSD comparators.",
+      "primary_declarations": [
+        "LF01.calibrated_psd_upper"
+      ],
+      "module_order": [
+        "LF01"
+      ],
+      "source_sha256": {
+        "LF01.lean": "23347f3965561cc0cfd2a72911fe5d7e5cdd6b4f0f73b604f42e831f3c936e51"
+      },
+      "source_line_count": 2548,
+      "author_compile_exit": 0,
+      "author_compile_wall_seconds": 38.97,
+      "audited_declarations": 57,
+      "audit_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "original_project_archive_sha256": "1e08f3924da5ae9c61cb1c307639ee27e4d182a03ace9bcc30da3494e6e3cb21",
+      "evidence_note": "Original author build output; local paths normalized in author-compile.log. The Lean source bytes are unchanged. The public standalone Lake wrapper is a packaging adaptation, not a newly executed proof check.",
+      "rights": "MIT for project code; CC BY 4.0 for project-authored research documentation and evidence; upstream dependencies retain their licenses.",
+      "path": "upper-bound"
+    },
+    {
+      "task": "LF02-B",
+      "source_commit": "75edf01e2b9bab876c3244f02c223d99706a1dca",
+      "paper": "paper/MANUSCRIPT.md",
+      "paper_sha256": "31fc5269da648d7666b3005f9af0181330e46d9a36fc225faec800df6499733d",
+      "paper_content_ni": "ni:///sha-256;MfxSadpkjXZmswBfmvAYEzDkbZo2_CJfrsgA32SZcz0",
+      "paper_record_ni": "ni:///sha-256;U41saiLKmnco9lWwS5cxOM6x3TWNsy2tjFJeKvc7SgI",
+      "lean_toolchain": "leanprover/lean4:v4.19.0",
+      "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+      "scope": "Part II: same-rank-class sharpness in discrete and continuous time, plus arbitrary fixed sensors at rank two and codimension one; intermediate-rank sensors are existential.",
+      "primary_declarations": [
+        "LF02.all_rank_discrete_sharpness",
+        "LF02.all_rank_ctmc_sharpness",
+        "LF02.fixed_rank_two_ctmc_sharpness",
+        "LF02.fixed_codim_one_ctmc_sharpness"
+      ],
+      "module_order": [
+        "Sharpness",
+        "CTMC",
+        "CodimPlane",
+        "CodimAlgebra",
+        "CodimWords",
+        "CodimCTMC"
+      ],
+      "source_sha256": {
+        "Sharpness.lean": "5a6f324ca0eacb9a28167cf1a35601f50132b4436a257366a7debde5bae638c5",
+        "CTMC.lean": "009e19df273f5c19b47e649eaa6775b5f7158543093416b8cdbf746001b49969",
+        "CodimPlane.lean": "497f34f99ea7f906768839850a8cc9d3fc926fd7eec676d038da0d25e955e699",
+        "CodimAlgebra.lean": "82bb191cae7d13ff9b80786599f329a4ed6d8d3041c7c3f1052bae7711e0d374",
+        "CodimWords.lean": "58c42ea447510ec05db82c1cf37c6370233260ec4266a1633bca7393f84c74e1",
+        "CodimCTMC.lean": "36c9949921e5df18464300559d6a43480bc0451660d74f6a07035ca0dea90518"
+      },
+      "source_line_count": 2731,
+      "author_compile_exit": 0,
+      "author_compile_wall_seconds": 83.61,
+      "audited_declarations": 45,
+      "audit_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "original_project_archive_sha256": "a491b76bc18f14c86a5cc2e50b5480b5c92d9efe3a53f3df283d85d425d31704",
+      "evidence_note": "Original author build output; local paths normalized in author-compile.log. The Lean source bytes are unchanged. The public standalone Lake wrapper is a packaging adaptation, not a newly executed proof check.",
+      "rights": "MIT for project code; CC BY 4.0 for project-authored research documentation and evidence; upstream dependencies retain their licenses.",
+      "path": "sharpness"
+    }
+  ],
+  "scope": "Supplementary formal proof evidence for exact stated claims. Original manuscript, records, scientific reviews and catalog remain unchanged; this index does not transfer earlier review labels or assert full-paper formalization."
+}

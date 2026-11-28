@@ -1,0 +1,135 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+Mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+23347f3965561cc0cfd2a72911fe5d7e5cdd6b4f0f73b604f42e831f3c936e51  <project>/LF01.lean
+'LF01.invariant_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.plateau_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.obs_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.full_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.obs_one_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.split_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.central_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.reverse_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.psd_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.pair_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.relations_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.relation_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.transport_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.transfer_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.transfer_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.transfer_obs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.transfer_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.centered_line_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.fix_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.hyperplane_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.scalar_endgame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.hyperplane_endgame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.central_pair_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.full_obs_identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.rank_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.fix_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.no_kernel_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.spd_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.weightedAdj_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.calibrated_spd_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.nonsingular_psd_is_spd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.general_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.calibrated_nonsingular_psd_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.singular_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.two_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.diagonal_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.image_kernel_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.diagonal_orbit_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.orbit_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.encounter_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.agree_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.map_rank_kernel_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.singular_common_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.bottom_inverse_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.root_inverse_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.rational_numerator_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.rational_numerator_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.exists_interval_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.separating_emission' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.diagonalShift_selfadj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.resolvent_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.affine_negative_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.extendEmbedding_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.oblique_resolvent_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.singular_endgame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.general_psd_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF01.calibrated_psd_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+LF01.calibrated_psd_upper.{u_1, u_2} {ι : Type u_1} {α : Type u_2} [Fintype ι] [Fintype α] (π : LF01.Vec ι)
+  (pos : ∀ (i : ι), 0 < π i) (E : α → LF01.Vec ι) (hE : ∀ (i : ι), ∑ a, E a i = 1)
+  (sep : ∀ (i j : ι), i ≠ j → ∃ a, E a i ≠ E a j) (P Q : LF01.Op ι) (nonSing : Function.Injective ⇑P)
+  (statP : ∀ (x : LF01.Vec ι), LF01.ip π LF01.root (P x) = LF01.ip π LF01.root x) (hP : P LF01.root = LF01.root)
+  (hQ : Q LF01.root = LF01.root) (sym : LF01.IsAdj π Q Q) (psd : ∀ (x : LF01.Vec ι), 0 ≤ LF01.ip π x (Q x)) (r : ℕ)
+  (rankE : finrank ℝ ↥(Submodule.span ℝ (Set.range E)) = r) (hr : r < Fintype.card ι) (nonDB : ¬LF01.IsAdj π P P) :
+  ∃ w, w.length ≤ 2 * (Fintype.card ι - r) + 1 ∧ LF01.prob π E P w ≠ LF01.prob π E Q w
+LF01.calibrated_nonsingular_psd_upper.{u_1, u_2} {ι : Type u_1} {α : Type u_2} [Fintype ι] [Fintype α] (π : LF01.Vec ι)
+  (pos : ∀ (i : ι), 0 < π i) (E : α → LF01.Vec ι) (hE : ∀ (i : ι), ∑ a, E a i = 1)
+  (sep : ∀ (i j : ι), i ≠ j → ∃ a, E a i ≠ E a j) (P Q : LF01.Op ι) (nonSing : Function.Injective ⇑P)
+  (statP : ∀ (x : LF01.Vec ι), LF01.ip π LF01.root (P x) = LF01.ip π LF01.root x) (hP : P LF01.root = LF01.root)
+  (hQ : Q LF01.root = LF01.root) (sym : LF01.IsAdj π Q Q) (psd : ∀ (x : LF01.Vec ι), 0 ≤ LF01.ip π x (Q x))
+  (qinj : Function.Injective ⇑Q) (r : ℕ) (rankE : finrank ℝ ↥(Submodule.span ℝ (Set.range E)) = r)
+  (hr : r < Fintype.card ι) (nonDB : ¬LF01.IsAdj π P P) :
+  ∃ w, w.length ≤ 2 * (Fintype.card ι - r) + 1 ∧ LF01.prob π E P w ≠ LF01.prob π E Q w
+LF01.no_kernel_upper.{u_1, u_2} {ι : Type u_1} {α : Type u_2} [Fintype ι] [Fintype α] (π : LF01.Vec ι)
+  (pos : ∀ (i : ι), 0 < π i) (E : α → LF01.Vec ι) (hE : ∀ (i : ι), ∑ a, E a i = 1)
+  (sep : ∀ (i j : ι), i ≠ j → ∃ a, E a i ≠ E a j) (P L : LF01.Vec ι ≃ₗ[ℝ] LF01.Vec ι) (Q : LF01.Op ι)
+  (adj : LF01.IsAdj π ↑P ↑L) (sym : LF01.IsAdj π Q Q) (psd : ∀ (x : LF01.Vec ι), 0 ≤ LF01.ip π x (Q x))
+  (hP : P LF01.root = LF01.root) (hL : L LF01.root = LF01.root) (hQ : Q LF01.root = LF01.root) (r : ℕ)
+  (rankE : finrank ℝ ↥(Submodule.span ℝ (Set.range E)) = r) (hr : r < Fintype.card ι)
+  (inj : ∀ x ∈ LF01.obs E Q (Fintype.card ι - r), Q x = 0 → x = 0) (nonDB : ↑P ≠ ↑L) :
+  ∃ w, w.length ≤ 2 * (Fintype.card ι - r) + 1 ∧ LF01.prob π E (↑P) w ≠ LF01.prob π E Q w
+LF01.singular_reduction.{u_1, u_2} {ι : Type u_1} {α : Type u_2} [Fintype ι] [Fintype α] (π : LF01.Vec ι)
+  (pos : ∀ (i : ι), 0 < π i) (E : α → LF01.Vec ι) (hE : ∀ (i : ι), ∑ a, E a i = 1)
+  (sep : ∀ (i j : ι), i ≠ j → ∃ a, E a i ≠ E a j) (P L : LF01.Vec ι ≃ₗ[ℝ] LF01.Vec ι) (Q : LF01.Op ι)
+  (adj : LF01.IsAdj π ↑P ↑L) (sym : LF01.IsAdj π Q Q) (psd : ∀ (x : LF01.Vec ι), 0 ≤ LF01.ip π x (Q x))
+  (hP : P LF01.root = LF01.root) (hL : L LF01.root = LF01.root) (hQ : Q LF01.root = LF01.root) (r : ℕ)
+  (rankE : finrank ℝ ↥(Submodule.span ℝ (Set.range E)) = r) (hr : r < Fintype.card ι) (nonDB : ↑P ≠ ↑L)
+  (eqword : ∀ (w : List α), w.length ≤ 2 * (Fintype.card ι - r) + 1 → LF01.prob π E (↑P) w = LF01.prob π E Q w) :
+  finrank ℝ ↥(LinearMap.ker Q) = 1 ∧
+    LF01.obs E Q (Fintype.card ι - r) = ⊤ ∧
+      finrank ℝ ↥(LF01.obs E (↑P) (Fintype.card ι - r)) = Fintype.card ι - 1 ∧
+        finrank ℝ ↥(LF01.obs E (↑L) (Fintype.card ι - r)) = Fintype.card ι - 1
+LF01.singular_common_transport.{u_1, u_2} {ι : Type u_1} {α : Type u_2} [Fintype ι] [Fintype α] (π : LF01.Vec ι)
+  (pos : ∀ (i : ι), 0 < π i) (E : α → LF01.Vec ι) (hE : ∀ (i : ι), ∑ a, E a i = 1)
+  (sep : ∀ (i j : ι), i ≠ j → ∃ a, E a i ≠ E a j) (P L : LF01.Vec ι ≃ₗ[ℝ] LF01.Vec ι) (Q : LF01.Op ι)
+  (adj : LF01.IsAdj π ↑P ↑L) (sym : LF01.IsAdj π Q Q) (psd : ∀ (x : LF01.Vec ι), 0 ≤ LF01.ip π x (Q x))
+  (hP : P LF01.root = LF01.root) (hL : L LF01.root = LF01.root) (hQ : Q LF01.root = LF01.root) (r : ℕ)
+  (rankE : finrank ℝ ↥(Submodule.span ℝ (Set.range E)) = r) (hr : r < Fintype.card ι) (nonDB : ↑P ≠ ↑L)
+  (eqword : ∀ (w : List α), w.length ≤ 2 * (Fintype.card ι - r) + 1 → LF01.prob π E (↑P) w = LF01.prob π E Q w) :
+  ∃ F,
+    (∀ (w : List α),
+        w.length ≤ Fintype.card ι - r →
+          F (LF01.word E Q w) = LF01.word E (↑P) w ∧ F (LF01.word E Q w) = LF01.word E (↑L) w) ∧
+      LinearMap.ker F = LinearMap.ker Q ∧
+        F LF01.root = LF01.root ∧
+          (∀ (x : LF01.Vec ι), LF01.ip π LF01.root (F x) = LF01.ip π LF01.root x) ∧
+            (∀ (x y : LF01.Vec ι), LF01.ip π (F x) (P (F y)) = LF01.ip π x (Q y)) ∧
+              ∀ (a : α) (x y : LF01.Vec ι),
+                LF01.ip π (L (F x)) ((LF01.diag (E a)) (P (F y))) = LF01.ip π (Q x) ((LF01.diag (E a)) (Q y))
+LF01.oblique_resolvent_obstruction.{u_1, u_2} {ι : Type u_1} {α : Type u_2} [Fintype ι] [Fintype α] (π : LF01.Vec ι)
+  (pos : ∀ (i : ι), 0 < π i) (E : α → LF01.Vec ι) (hE : ∀ (i : ι), ∑ a, E a i = 1)
+  (sep : ∀ (i j : ι), i ≠ j → ∃ a, E a i ≠ E a j) (U : Submodule ℝ (LF01.Vec ι))
+  (dim : finrank ℝ ↥U + 1 = finrank ℝ (LF01.Vec ι)) (rt : LF01.root ∈ U) (z : LF01.Vec ι) (zu : LF01.ip π z z = 1)
+  (mem : ∀ (x : LF01.Vec ι), x ∈ U ↔ LF01.ip π z x = 0) (A B W : ↥U →ₗ[ℝ] LF01.Vec ι) (b d : ↥U →ₗ[ℝ] ℝ)
+  (aform : ∀ (x : ↥U), A x = ↑x + b x • z) (bform : ∀ (x : ↥U), B x = ↑x + d x • z) (winj : Function.Injective ⇑W)
+  (art : A ⟨LF01.root, rt⟩ = LF01.root) (brt : B ⟨LF01.root, rt⟩ = LF01.root) (wrt : W ⟨LF01.root, rt⟩ = LF01.root)
+  (wmean : ∀ (x : ↥U), LF01.ip π LF01.root (W x) = LF01.ip π LF01.root ↑x)
+  (central :
+    ∀ (a : α) (x y : ↥U), LF01.ip π (A x) ((LF01.diag (E a)) (B y)) = LF01.ip π (W x) ((LF01.diag (E a)) (W y))) :
+  b = d
+LF01.singular_endgame.{u_1, u_2} {ι : Type u_1} {α : Type u_2} [Fintype ι] [Fintype α] (π : LF01.Vec ι)
+  (pos : ∀ (i : ι), 0 < π i) (E : α → LF01.Vec ι) (hE : ∀ (i : ι), ∑ a, E a i = 1)
+  (sep : ∀ (i j : ι), i ≠ j → ∃ a, E a i ≠ E a j) (P L Q F : LF01.Op ι) (adj : LF01.IsAdj π P L)
+  (sym : LF01.IsAdj π Q Q) (psd : ∀ (x : LF01.Vec ι), 0 ≤ LF01.ip π x (Q x)) (hP : P LF01.root = LF01.root)
+  (hL : L LF01.root = LF01.root) (ker1 : finrank ℝ ↥(LinearMap.ker Q) = 1) (kerF : LinearMap.ker F = LinearMap.ker Q)
+  (frt : F LF01.root = LF01.root) (fmean : ∀ (x : LF01.Vec ι), LF01.ip π LF01.root (F x) = LF01.ip π LF01.root x)
+  (compress : ∀ (x y : LF01.Vec ι), LF01.ip π (F x) (P (F y)) = LF01.ip π x (Q y))
+  (central :
+    ∀ (a : α) (x y : LF01.Vec ι),
+      LF01.ip π (L (F x)) ((LF01.diag (E a)) (P (F y))) = LF01.ip π (Q x) ((LF01.diag (E a)) (Q y))) :
+  P = L
+verification wall=38.97 s user=72.80 s sys=2.61 s

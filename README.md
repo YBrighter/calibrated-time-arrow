@@ -1,5 +1,7 @@
 # Calibrated Time Arrow
 
+[Lean formalization supplements](formalization/README.md) — machine-checked proofs of selected core results.
+
 **Sharp comparison horizons for calibrated hidden Markov observations of continuous-time irreversibility.**
 
 How many observations are sufficient to distinguish a non-reversible sampled Markov dynamics from a reversible one when both share the same calibrated noisy sensor? With $n$ hidden states, rank-$r$ positive row-distinct emissions and common positive stationarity, a nonsingular non-detailed-balanced transition differs from a reversible PSD comparator on a word of length at most $2(n-r)+1$. Genuine CTMC examples attain this bound over the rank class. The first reversal witness can instead require $2(n-r)+2$ symbols. A longer $2(n-r)+3$ window provides stability on nonsingular compact classes. Fixed-interval sampling can erase generator irreversibility entirely.

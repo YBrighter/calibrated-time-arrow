@@ -1,0 +1,32 @@
+{
+  "task": "LF01",
+  "source_commit": "75edf01e2b9bab876c3244f02c223d99706a1dca",
+  "paper": "paper/MANUSCRIPT.md",
+  "paper_sha256": "31fc5269da648d7666b3005f9af0181330e46d9a36fc225faec800df6499733d",
+  "paper_content_ni": "ni:///sha-256;MfxSadpkjXZmswBfmvAYEzDkbZo2_CJfrsgA32SZcz0",
+  "paper_record_ni": "ni:///sha-256;U41saiLKmnco9lWwS5cxOM6x3TWNsy2tjFJeKvc7SgI",
+  "lean_toolchain": "leanprover/lean4:v4.19.0",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "scope": "Part I: general finite-word comparison upper bound, including singular PSD comparators.",
+  "primary_declarations": [
+    "LF01.calibrated_psd_upper"
+  ],
+  "module_order": [
+    "LF01"
+  ],
+  "source_sha256": {
+    "LF01.lean": "23347f3965561cc0cfd2a72911fe5d7e5cdd6b4f0f73b604f42e831f3c936e51"
+  },
+  "source_line_count": 2548,
+  "author_compile_exit": 0,
+  "author_compile_wall_seconds": 38.97,
+  "audited_declarations": 57,
+  "audit_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "original_project_archive_sha256": "1e08f3924da5ae9c61cb1c307639ee27e4d182a03ace9bcc30da3494e6e3cb21",
+  "evidence_note": "Original author build output; local paths normalized in author-compile.log. The Lean source bytes are unchanged. The public standalone Lake wrapper is a packaging adaptation, not a newly executed proof check.",
+  "rights": "MIT for project code; CC BY 4.0 for project-authored research documentation and evidence; upstream dependencies retain their licenses."
+}

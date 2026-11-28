@@ -1,0 +1,264 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+roots ['Mathlib.LinearAlgebra.Vandermonde', 'Mathlib.Analysis.Normed.Algebra.MatrixExponential', 'Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic', 'Mathlib.Analysis.SpecialFunctions.Log.Basic', 'Mathlib.LinearAlgebra.FiniteDimensional.Lemmas', 'Mathlib.Topology.MetricSpace.CauSeqFilter'] missing 0
+Total 0.0006028279999554798 done 0 of 0
+=== Sharpness ===
+<project>/Sharpness.lean:346:34: warning: unused variable `hj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<project>/Sharpness.lean:1000:0: warning: automatically included section variable(s) unused in theorem 'LF02.reset_apply':
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1003:0: warning: automatically included section variable(s) unused in theorem 'LF02.reset_mulVec':
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1226:0: warning: automatically included section variable(s) unused in theorem 'LF02.channel_sum':
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1231:0: warning: automatically included section variable(s) unused in theorem 'LF02.one_mem_sensor_span':
+  [Fintype S]
+  [DecidableEq S]
+  [Nonempty A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] [Nonempty A] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1289:0: warning: automatically included section variable(s) unused in theorem 'LF02.padK_stoch':
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1292:0: warning: automatically included section variable(s) unused in theorem 'LF02.padK_stationary':
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1306:0: warning: automatically included section variable(s) unused in theorem 'LF02.padK_nonneg':
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1308:0: warning: automatically included section variable(s) unused in theorem 'LF02.padPi_pos':
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1310:0: warning: automatically included section variable(s) unused in theorem 'LF02.padPi_sum':
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1358:0: warning: automatically included section variable(s) unused in theorem 'LF02.padE_nonneg':
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1360:0: warning: automatically included section variable(s) unused in theorem 'LF02.padE_sum':
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1362:0: warning: automatically included section variable(s) unused in theorem 'LF02.padE_injective':
+  [Fintype S]
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] [DecidableEq S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1374:0: warning: automatically included section variable(s) unused in theorem 'LF02.padE_independent':
+  [Fintype S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/Sharpness.lean:1443:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<project>/Sharpness.lean:1516:47: warning: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+<project>/Sharpness.lean:1635:0: warning: automatically included section variable(s) unused in theorem 'LF02.pad_generator':
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+LF02.all_rank_discrete_sharpness : ∀ (n r : ℕ),
+  3 ≤ n →
+    2 ≤ r →
+      r < n →
+        Fintype.card (LF02.Mode (n - r) ⊕ Fin (r - 2)) = n ∧
+          Fintype.card (Bool ⊕ Fin (r - 2)) = r ∧
+            ∃ π P Q E,
+              (∀ (i : LF02.Mode (n - r) ⊕ Fin (r - 2)), 0 < π i) ∧
+                ∑ i, π i = 1 ∧ LF02.SensorOK E r ∧ LF02.ModelOK π P Q ∧ LF02.SharpAt π P Q E (2 * (n - r) + 1)
+@LF02.fixed_rank_two_discrete_sharpness : ∀ {j : ℕ},
+  0 < j →
+    ∀ {A : Type u_1} [inst : Fintype A] (π : LF02.Vec j),
+      (∀ (i : LF02.Mode j), 0 < π i) →
+        ∑ i, π i = 1 →
+          ∀ (E : A → LF02.Vec j), LF02.SensorOK E 2 → ∃ P Q, LF02.ModelOK π P Q ∧ LF02.SharpAt π P Q E (2 * j + 1)
+@LF02.binary_sharpness : ∀ {j : ℕ},
+  0 < j →
+    ∀ (π x : LF02.Vec j),
+      (∀ (i : LF02.Mode j), 0 < π i) →
+        ∑ i, π i = 1 →
+          (∀ (i : LF02.Mode j), 0 < x i) →
+            (∀ (i : LF02.Mode j), x i < 1) →
+              Function.Injective x →
+                LF02.SensorOK (LF02.binaryE x) 2 ∧
+                  ∃ P Q, LF02.ModelOK π P Q ∧ LF02.SharpAt π P Q (LF02.binaryE x) (2 * j + 1)
+@LF02.generator_eventually_positive : ∀ {j : ℕ} (F : LF02.Frame j),
+  0 < j →
+    ∀ (c θ : ℝ),
+      ∃ bound < 0,
+        ∀ a < bound,
+          (∀ (i k : LF02.Mode j), i ≠ k → 0 < LF02.stateG F a c θ i k) ∧
+            LF02.GeneratorOK F.pi (LF02.stateG F a c θ) ∧ LF02.GeneratorOK F.pi (LF02.stateG F a 0 0)
+'LF02.all_rank_discrete_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.fixed_rank_two_discrete_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.binary_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.makeFrame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.powV_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.normV_orthonormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.normV_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.normV_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.short_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.middle_gap_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.first_binary_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.conditional_binary_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.padding_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.reset_mixed_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.reset_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.channel_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.padded_binary_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.generator_eventually_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.pad_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.reset_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.stationary_generator_reset_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.modeRot_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.modePlane_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.modePlane_rot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.modeRot_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m39.537s
+user	1m25.665s
+sys	0m8.045s
+=== CTMC ===
+<project>/CTMC.lean:103:0: warning: automatically included section variable(s) unused in theorem 'LF02.outer_stationary_idem':
+  [DecidableEq S]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq S] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+<project>/CTMC.lean:353:43: warning: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+@LF02.CTMCOK : {S : Type u_1} →
+  [inst : Fintype S] →
+    [inst : DecidableEq S] → (S → ℝ) → Matrix S S ℝ → Matrix S S ℝ → Matrix S S ℝ → Matrix S S ℝ → Prop
+@LF02.binary_ctmc_sharpness : ∀ {j : ℕ},
+  0 < j →
+    ∀ (π x : LF02.Vec j),
+      (∀ (i : LF02.Mode j), 0 < π i) →
+        ∑ i, π i = 1 →
+          (∀ (i : LF02.Mode j), 0 < x i) →
+            (∀ (i : LF02.Mode j), x i < 1) →
+              Function.Injective x →
+                LF02.SensorOK (LF02.binaryE x) 2 ∧
+                  ∃ P Q GP GQ,
+                    LF02.ModelOK π P Q ∧ LF02.SharpAt π P Q (LF02.binaryE x) (2 * j + 1) ∧ LF02.CTMCOK π P Q GP GQ
+@LF02.padded_binary_ctmc_sharpness : ∀ {j : ℕ},
+  0 < j →
+    ∀ (s : ℕ) (π x : LF02.Vec j),
+      (∀ (i : LF02.Mode j), 0 < π i) →
+        ∑ i, π i = 1 →
+          (∀ (i : LF02.Mode j), 0 < x i) →
+            (∀ (i : LF02.Mode j), x i < 1) →
+              Function.Injective x →
+                ∃ π' P Q GP GQ E,
+                  (∀ (i : LF02.Mode j ⊕ Fin s), 0 < π' i) ∧
+                    ∑ i, π' i = 1 ∧
+                      LF02.SensorOK E (s + 2) ∧
+                        LF02.ModelOK π' P Q ∧ LF02.SharpAt π' P Q E (2 * j + 1) ∧ LF02.CTMCOK π' P Q GP GQ
+LF02.all_rank_ctmc_sharpness : ∀ (n r : ℕ),
+  3 ≤ n →
+    2 ≤ r →
+      r < n →
+        Fintype.card (LF02.Mode (n - r) ⊕ Fin (r - 2)) = n ∧
+          Fintype.card (Bool ⊕ Fin (r - 2)) = r ∧
+            ∃ π P Q GP GQ E,
+              (∀ (i : LF02.Mode (n - r) ⊕ Fin (r - 2)), 0 < π i) ∧
+                ∑ i, π i = 1 ∧
+                  LF02.SensorOK E r ∧
+                    LF02.ModelOK π P Q ∧ LF02.SharpAt π P Q E (2 * (n - r) + 1) ∧ LF02.CTMCOK π P Q GP GQ
+@LF02.fixed_rank_two_ctmc_sharpness : ∀ {j : ℕ},
+  0 < j →
+    ∀ {A : Type u_1} [inst : Fintype A] (π : LF02.Vec j),
+      (∀ (i : LF02.Mode j), 0 < π i) →
+        ∑ i, π i = 1 →
+          ∀ (E : A → LF02.Vec j),
+            LF02.SensorOK E 2 →
+              ∃ P Q GP GQ, LF02.ModelOK π P Q ∧ LF02.SharpAt π P Q E (2 * j + 1) ∧ LF02.CTMCOK π P Q GP GQ
+'LF02.scalar_complex_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.scalar_real_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.exp_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.exp_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.exp_plane_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.exp_mul_reset_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.reset_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.pad_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.stateG_exp_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.stateG_exp_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.stateG_null_DB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.binary_ctmc_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.padded_binary_ctmc_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.all_rank_ctmc_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.fixed_rank_two_ctmc_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m22.584s
+user	0m33.997s
+sys	0m1.249s
+=== CodimPlane ===
+<project>/CodimPlane.lean:55:29: warning: unused variable `hj`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'LF02.codim_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.619s
+user	0m4.161s
+sys	0m0.429s
+=== CodimAlgebra ===
+<project>/CodimAlgebra.lean:80:91: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+<project>/CodimAlgebra.lean:84:79: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+real	0m4.560s
+user	0m8.776s
+sys	0m1.370s
+=== CodimWords ===
+'LF02.WeightedPlane.fixed_plane_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m3.989s
+user	0m4.335s
+sys	0m0.613s
+=== CodimCTMC ===
+@LF02.fixed_codim_one_ctmc_sharpness : ∀ {j : ℕ},
+  0 < j →
+    ∀ {A : Type u_1} [inst : Fintype A] (π : LF02.Vec j),
+      (∀ (i : LF02.Mode j), 0 < π i) →
+        ∑ i, π i = 1 →
+          ∀ (E : A → LF02.Vec j),
+            LF02.SensorOK E (j + 1) → ∃ P Q GP GQ, LF02.ModelOK π P Q ∧ LF02.SharpAt π P Q E 3 ∧ LF02.CTMCOK π P Q GP GQ
+'LF02.WeightedPlane.gen_exp_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.WeightedPlane.gen_exp_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LF02.fixed_codim_one_ctmc_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m6.142s
+user	0m6.966s
+sys	0m0.683s
+Dependency logs: <temporary-directory>
+real 83.61
+user 146.47
+sys 13.20
